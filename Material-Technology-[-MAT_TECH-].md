@@ -44,7 +44,7 @@
 [ ST99 ]()
 
 **Rubble (field stone) or semi-dressed stone**
-[ STRUB ] 
+[ STRUB ]()
 
 **Dressed Stone**
 [ STDRE ]()
@@ -61,10 +61,10 @@
 **Fired clay unit, hollow brick or tiles**
 [ CLBLH ]()
 
-**Concrete blocks, unknown type **
+**Concrete blocks, unknown type**
 [ CB99 ]()
 
-**Concrete blocks, solid **
+**Concrete blocks, solid**
 [ CBS ]()
 
 **Concrete blocks, hollow**
