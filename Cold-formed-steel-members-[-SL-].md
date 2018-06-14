@@ -1,0 +1,1 @@
+Steel members that are formed from folded (cold-formed) sheet steel. Typically used in steel framed house construction in conjunction with sheet materials that may provide bracing.
