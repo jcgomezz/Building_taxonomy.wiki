@@ -4,4 +4,30 @@
 **Concrete, unknown reinforcement** 
 [ C99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Concrete,-unknown-reinforcement-%5B-C99-%5D)
 
+**Concrete, unreinforced**
+[ CU ](https://github.com/jcgomezz/Building_taxonomy/wiki/Concrete,-unreinforced-%5B-CU-%5D)
+
+**Concrete, reinforced**
+[ CR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Concrete,-reinforced-%5B-CR-%5D)
+
+**Concrete, composite with Steel Section**
+[ CR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Concrete,-composite-with-steel-section-%5BSRC%5D)
+
+**Steel**
+[ S ](https://github.com/jcgomezz/Building_taxonomy/wiki/Steel-%5BS%5D)
+
+**Metal, except Steel**
+[ ME ](https://github.com/jcgomezz/Building_taxonomy/wiki/Metal,-except-Steel-%5B-ME-%5D)
+
+**Masonry, unknown reinforcement**
+[ M99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Masonry,-unknown-reinforcement-%5B-M99-%5D)
+
+**Masonry, unreinforced**
+[ MUR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Masonry,-unreinforced-%5B-MUR-%5D)
+
+**Masonry, confined**
+[ MCF ](https://github.com/jcgomezz/Building_taxonomy/wiki/Masonry,-confined-%5B-MCF-%5D)
+
+**Masonry, reinforced**
+[ MR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Masonry,-reinforced-%5B-MR-%5D)
 
