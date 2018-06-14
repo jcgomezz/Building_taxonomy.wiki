@@ -11,3 +11,5 @@ Reinforced concrete slab and columns under construction, Canada (S. Brzev)
 Reinforced concrete building, New Zealand (A. Charleson)
 
 ![](https://taxonomy.openquake.org/images/cr_usa_brzev_1_400x255.jpg)
+
+Reinforced concrete wall and column retrofitted with carbon fibrewrap, USA (S. Brzev)
