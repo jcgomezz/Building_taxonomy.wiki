@@ -14,6 +14,6 @@ Cold-formed steel framing detail, USA (S. Brzev)
 
 Cold-formed steel construction, Kyrgyzstan (left: K. Kanbolotov; right: U. Begaliev, A. Duishev, and R. Musakov)
 
-https://taxonomy.openquake.org/images/sl_kyrgyzstan_begaliev_1_316x238.jpg
+![](https://taxonomy.openquake.org/images/sl_kyrgyzstan_begaliev_1_316x238.jpg)
 
 Cold-formed steel framing under construction, Kyrgyzstan (U. Begaliev, A. Duishev, and R. Musakov)
