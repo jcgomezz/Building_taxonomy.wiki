@@ -17,7 +17,7 @@
 [ S99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Steel-%5B-S99-%5D)
 
 **Cold-formed steel members**
-[ SL ](https://github.com/jcgomezz/Building_taxonomy/wiki/Cold-formed-steel-members-%5B-SL-%5D)
+[ SL ](https://github.com/jcgomezz/Building_taxonomy/wiki/Cold-formed-steel-members-%5BSL%5D)
 
 **Hot-rolled steel members**
 [ SR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Hot-rolled-steel-members-%5B-SR-%5D)
