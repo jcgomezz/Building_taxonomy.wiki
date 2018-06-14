@@ -18,4 +18,4 @@ Adobe walls reinforced with a polymer mesh (geogrid) attached to the walls by pl
 ![](https://taxonomy.openquake.org/images/mr_chile_brzev_1_344x258.jpg)
 ![](https://taxonomy.openquake.org/images/mr_chile_whe5_665x481.jpg)
 
-ypical reinforcement arrangement, Chile (Moroni, Gomez, and Astroza, World Housing Encyclopedia Report 5)
+Typical reinforcement arrangement, Chile (Moroni, Gomez, and Astroza, World Housing Encyclopedia Report 5)
