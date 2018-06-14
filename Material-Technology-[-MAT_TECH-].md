@@ -23,7 +23,7 @@
 [ SR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Hot-rolled-steel-members-%5B-SR-%5D)
 
 **Steel, other**
-[ MEO ]()
+[ MEO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Steel,-other-%5BMEO%5D)
 
 **Metal, unknown**
 [ ME99 ]()
