@@ -1,0 +1,1 @@
+It is clear that the structural material is concrete, but the type of concrete construction and whether it was precast, cast-in-place, pre-stressed etc is unknown.
