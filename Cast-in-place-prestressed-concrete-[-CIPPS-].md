@@ -1,7 +1,6 @@
 As per Cast-in-Place Concrete, but where primary members of the Lateral Load-Resisting System are post-tensioned with steel cables or rods.
 
 ![](https://taxonomy.openquake.org/images/cipps_canada_brzev_1_315x197.jpg)
-
 A typical prestressing cable (S. Brzev)
 
 ![](https://taxonomy.openquake.org/images/cipps_canada_brzev_2_387x215.jpg)
