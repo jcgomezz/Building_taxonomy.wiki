@@ -1,0 +1,1 @@
+**Concrete, unknown reinforcement [ C99 ]** The structural material is concrete, but it is not known if the concrete is reinforced or unreinforced.
