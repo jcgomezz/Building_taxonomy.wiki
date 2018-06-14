@@ -1,0 +1,1 @@
+Any steel construction type that is known but does not fit the descriptions of the other steel construction types in this table.
