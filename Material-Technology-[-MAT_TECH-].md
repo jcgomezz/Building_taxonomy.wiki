@@ -1,7 +1,7 @@
-** Unknown concrete technology ** 
+**Unknown concrete technology** 
 [ CT99 ]()
 
-** Cast-in-place concrete ** 
+**Cast-in-place concrete** 
 [ CIP ]()
 **Precast concrete**
 [ PC ]()
