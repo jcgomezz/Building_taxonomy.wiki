@@ -3,85 +3,125 @@
 
 **Cast-in-place concrete** 
 [ CIP ]()
+
 **Precast concrete**
 [ PC ]()
-** Cast-in-place prestressed concret **
+
+**Cast-in-place prestressed concret**
 [ CIPPS ]()
-** Precast prestressed concrete **
+
+**Precast prestressed concrete**
 [ PCPS ]()
-** Steel, unknown **
+
+**Steel, unknown**
 [ S99 ]()
-** Cold-formed steel members **
+
+**Cold-formed steel members**
 [ SL ]()
-** Hot-rolled steel members **
+
+**Hot-rolled steel members**
 [ SR ]()
-** Steel, other **
+
+**Steel, other**
 [ MEO ]()
-** Metal, unknown **
+
+**Metal, unknown**
 [ ME99 ]()
-** Iron **
+
+**Iron**
 [ MEIR ]()
-** Metal, other **
+
+**Metal, other**
 [ MEO ]()
-** Masonry unit, unknown **
+
+**Masonry unit, unknown**
 [ MUN99 ]()
-** Adobe blocks **
+
+**Adobe blocks**
 [ ADO ]()
-** Stone, unknown technology **
+
+**Stone, unknown technology**
 [ ST99 ]()
-** Rubble (field stone) or semi-dressed stone **
+
+**Rubble (field stone) or semi-dressed stone**
 [ STRUB ] 
-**Dressed Stone **
+
+**Dressed Stone**
 [ STDRE ]()
-** Fired clay unit, unknown type ** 
+
+**Fired clay unit, unknown type** 
 [ CL99 ]()
-** Fired clay unit, solid brick **
+
+**Fired clay unit, solid brick**
 [ CLBRS ]()
-** Fired clay unit, hollow brick ** 
+
+**Fired clay unit, hollow brick** 
 [ CLBRH ]()
-** Fired clay unit, hollow brick or tiles **
+
+**Fired clay unit, hollow brick or tiles**
 [ CLBLH ]()
+
 **Concrete blocks, unknown type **
 [ CB99 ]()
+
 **Concrete blocks, solid **
 [ CBS ]()
-** Concrete blocks, hollow **
+
+**Concrete blocks, hollow**
 [ CBH ]()
-** Masonry units, other **
+
+**Masonry units, other**
 [ MO ]()
-** Masonry reinforcement, unknown **
+
+**Masonry reinforcement, unknown**
 [ MR99 ]()
-** Steel-reinforced ** 
+
+**Steel-reinforced** 
 [ RS ]()
-** Wood-reinforced **
+
+**Wood-reinforced**
 [ RW ]()
-** Bamboo-, cane- or rope-reinforced **
+
+**Bamboo-, cane- or rope-reinforced**
 [ RB ]()
-** Fibre reinforcing mesh **
+
+**Fibre reinforcing mesh**
 [ RCM ]()
-** Reinforcing concrete bands **
+
+**Reinforcing concrete bands**
 [ RCB ]()
-** Unknown earth technology **
+
+**Unknown earth technology**
 [ ET99 ]()
-** Rammed earth **
+
+**Rammed earth**
 [ ETR ]()
-** Cob or wet construction **
+
+**Cob or wet construction**
 [ ETC ]()
-** Earth technology, other **
+
+**Earth technology, other**
 [ ETO ]()
-** Wood, unknown **
+
+**Wood, unknown**
 [ W99 ]()
-** Heavy wood  **
+
+**Heavy wood**
 [ WHE ]()
-** Light wood members **
+
+**Light wood members**
 [ WLI ]()
-** Solid wood **
+
+**Solid wood**
 [ WS ]()
-** Wattle and daub **
+
+**Wattle and daub**
 [ WWD ]()
-** Bamboo **
+
+**Bamboo**
 [ WBB ]()
-** Wood, other **
+
+**Wood, other**
 [ WO ]()
 
 
