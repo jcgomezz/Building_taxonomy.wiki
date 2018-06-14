@@ -1,0 +1,1 @@
+Steel is a strong and malleable material (alloy of iron and carbon) used for structural and non-structural purposes. Includes all grades and alloys of steel.
