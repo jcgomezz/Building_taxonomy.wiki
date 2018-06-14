@@ -1,0 +1,1 @@
+As per Precast Concrete, but where members of the Lateral Load-Resisting System are prestressed or post-tensioned with steel cables or rods.
