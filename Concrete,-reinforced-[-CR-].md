@@ -7,3 +7,7 @@ Includes prestressed concrete, and can be pre-cast or cast-in-place.
 Reinforced concrete slab and columns under construction, Canada (S. Brzev)
 
 ![](https://taxonomy.openquake.org/images/CR_NewZealand_Charleson_1_400x255.jpg)
+
+Reinforced concrete building, New Zealand (A. Charleson)
+
+![](https://taxonomy.openquake.org/images/cr_usa_brzev_1_400x255.jpg)
