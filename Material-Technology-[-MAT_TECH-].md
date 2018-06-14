@@ -1,26 +1,26 @@
 **Unknown concrete technology** 
-[ CT99 ]()
+[ CT99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Unknown-concrete-technology-%5BCT99%5D)
 
 **Cast-in-place concrete** 
-[ CIP ]()
+[ CIP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Cast-in-place-concrete--%5B-CIP-%5D)
 
 **Precast concrete**
-[ PC ]()
+[ PC ](https://github.com/jcgomezz/Building_taxonomy/wiki/Precast-concrete-%5BPC%5D)
 
 **Cast-in-place prestressed concrete**
-[ CIPPS ]()
+[ CIPPS ](https://github.com/jcgomezz/Building_taxonomy/wiki/Cast-in-place-prestressed-concrete-%5B-CIPPS-%5D)
 
 **Precast prestressed concrete**
-[ PCPS ]()
+[ PCPS ](https://github.com/jcgomezz/Building_taxonomy/wiki/Precast-prestressed-concrete-%5B-PCPS-%5D)
 
 **Steel, unknown**
-[ S99 ]()
+[ S99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Steel-%5B-S99-%5D)
 
 **Cold-formed steel members**
-[ SL ]()
+[ SL ](https://github.com/jcgomezz/Building_taxonomy/wiki/Cold-formed-steel-members-%5B-SL-%5D)
 
 **Hot-rolled steel members**
-[ SR ]()
+[ SR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Hot-rolled-steel-members-%5B-SR-%5D)
 
 **Steel, other**
 [ MEO ]()
