@@ -1,0 +1,1 @@
+Metal (except steel) is a material like aluminium or iron used as structural elements.
