@@ -1,0 +1,1 @@
+As per Cast-in-Place Concrete, but where primary members of the Lateral Load-Resisting System are post-tensioned with steel cables or rods.
