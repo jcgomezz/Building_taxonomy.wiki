@@ -1,0 +1,1 @@
+It is clear that the structural material is masonry, but the type of reinforcement is unknown. The reinforcing may be hidden, or information about it is unavailable.
