@@ -7,7 +7,7 @@
 **Precast concrete**
 [ PC ]()
 
-**Cast-in-place prestressed concret**
+**Cast-in-place prestressed concrete**
 [ CIPPS ]()
 
 **Precast prestressed concrete**
