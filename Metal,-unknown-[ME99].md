@@ -1,0 +1,1 @@
+It is clear that the structural material of the Lateral Load Resisting System is metal (and is not steel), but the type of metal is unknown. The material may be hidden or coated, or information about it is unavailable.
