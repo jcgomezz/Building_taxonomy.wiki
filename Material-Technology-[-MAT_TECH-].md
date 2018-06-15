@@ -56,10 +56,10 @@
 [ CLBRS ](https://github.com/jcgomezz/Building_taxonomy/wiki/Fired-clay-solid-bricks-%5BCLBRS%5D)
 
 **Fired clay unit, hollow brick** 
-[ CLBRH ]()
+[ CLBRH ](https://github.com/jcgomezz/Building_taxonomy/wiki/Fired-clay-hollow-bricks-%5BCLBRH%5D)
 
 **Fired clay unit, hollow brick or tiles**
-[ CLBLH ]()
+[ CLBLH ](https://github.com/jcgomezz/Building_taxonomy/wiki/Fired-clay-hollow-blocks-or-tiles-%5BCLBLH%5D)
 
 **Concrete blocks, unknown type**
 [ CB99 ]()
