@@ -1,0 +1,1 @@
+Any earthen construction type that is known but does not fit the descriptions of the other earth construction types in this table.
