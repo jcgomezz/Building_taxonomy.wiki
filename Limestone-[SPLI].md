@@ -12,9 +12,16 @@ Loadbearing masonry walls built using limestone - note hewn stones in the corner
 
 Limestone wall construction, school building, Nepal (M. Schildkamp)
 
-![](https://taxonomy.openquake.org/images/spli_algeria_farsi_1_400x185.jpg)
+![](https://taxonomy.openquake.org/images/spli_canada_lee_1_400x255.jpg)
+
+![](https://taxonomy.openquake.org/images/spli_canada_lee_2_200x255.jpg)
 
 Limestone masonry, multi-family housing, Kingston, Ontario, Canada (J. Lee)
+
+![](https://taxonomy.openquake.org/images/spli_canada_lee_3_384x185.jpg)
+![](https://taxonomy.openquake.org/images/spli_canada_lee_4_200x185.jpg)
+
+Limestone masonry, single-family home, Kingston, Ontario, Canada (J. Lee)
 
 ![](https://taxonomy.openquake.org/images/spli_algeria_farsi_1_400x185.jpg)
 
@@ -24,9 +31,9 @@ Limestone masonry, single-family home, Kingston, Ontario, Canada (J. Lee)
 
 Limestone masonry, single-family housing, Kingston, Ontario, Canada (J. Lee)
 
-![](https://taxonomy.openquake.org/images/spli_canada_lee_4_200x185.jpg)
+![](https://taxonomy.openquake.org/images/spli_canada_lee_7_400x185.jpg)
 
-![](https://taxonomy.openquake.org/images/spli_canada_lee_5_400x185.jpg)
+![](https://taxonomy.openquake.org/images/spli_canada_lee_8_200x185.jpg)
 
 Limestone masonry construction, church, Kingston, Ontario, Canada (J. Lee)
 
@@ -34,13 +41,7 @@ Limestone masonry construction, church, Kingston, Ontario, Canada (J. Lee)
 
 Limestone masonry wall in Ben-Daoud damaged in the 2010 Algeria earthquake (M. Farsi)
 
-![](https://taxonomy.openquake.org/images/spli_algeria_farsi_2_340x256.jpg)
-
-Limestone masonry wall in Beni-Ourtilane damaged in the 2000 earthquake (M. Farsi)
-
 ![](https://taxonomy.openquake.org/images/spli_italy-_brzev_1_289x217.jpg)
-
-Limestone wall construction, Italy (S. Brzev)
 
 ![](https://taxonomy.openquake.org/images/spli_france_brzevs_1-1_400x217.jpg)
 
