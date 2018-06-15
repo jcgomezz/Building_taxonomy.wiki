@@ -28,21 +28,20 @@ Reinforced concrete frame building with brick infill walls under construction, K
 
 Reinforced concrete frame infilled with stone masonry panels in M'Sila damaged in the 2010 Algeria earthquake (M. Farsi)
 
-![](https://taxonomy.openquake.org/images/lfinf_algeria_farsi_1_378x265.jpg)
+![](https://taxonomy.openquake.org/images/lfinf_algeria_brzev_1_353x265.jpg)
 
 This reinforced concrete frame building with hollow clay tile infills in Algiers was under construction at the time of the 2003 Boumerdes, Algeria earthquake, and it suffered damage at the first storey level (S. Brzev)
 
-![](https://taxonomy.openquake.org/images/lfinf_algeria_brzev_1_353x265.jpg)
+![](https://taxonomy.openquake.org/images/lfinf_uganda_lemkuhl_1_329x246.jpg)
 
 Reinforced concrete frame building with hollow clay block infills, Uganda (E. Lemkuhl)
 
-![](https://taxonomy.openquake.org/images/lfinf_uganda_lemkuhl_1_329x246.jpg)
+![](https://taxonomy.openquake.org/images/lfinf_tangier_morocco_scawthorn_1_382x323.jpg)
 
 Reinforced concrete frame with masonry infills, Tangier, Morocco (C. Scawthorn)
 
-![](https://taxonomy.openquake.org/images/lfinf_tangier_morocco_scawthorn_1_382x323.jpg)
-
 ![](https://taxonomy.openquake.org/images/lfinf_rabbat_morocco_scawthorn_2_286x232.jpg)
+
 Detail of a reinforced concrete frame with hollow clay tile infill, Rabbat, Morocco (C. Scawthorn)
 
 ![](https://taxonomy.openquake.org/images/lfinf_vietnam_scawthorn_1_265x353.jpg)
