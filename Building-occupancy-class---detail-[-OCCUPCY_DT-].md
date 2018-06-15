@@ -2,209 +2,209 @@
 Detail on the ocuopancy type
 
 **Residential, unknown type**
-[ RES99 ]
+[ RES99 ]()
  
 
 **Single dwelling**
-[ RES1 ]
+[ RES1 ]()
  
 
 **Multi-unit, unknown type**
-[ RES2 ]
+[ RES2 ]()
  
 
 **2 Units (duplex)**
-[ RES2A ]
+[ RES2A ]()
  
 
 **3-4 Units**
-[ RES2B ]
+[ RES2B ]()
  
 
 **5-9 Units**
-[ RES2C ]
+[ RES2C ]()
  
 
 **10-19 Units**
-[ RES2D ]
+[ RES2D ]()
  
 
 **20-49 Units**
-[ RES2E ]
+[ RES2E ]()
  
 
 **50+ Units**
-[ RES2F ]
+[ RES2F ]()
  
 
 **Temporary lodging**
-[ RES3 ]
+[ RES3 ]()
  
 
 **Institutional housing**
-[ RES4 ]
+[ RES4 ]()
  
 
 **Mobile home**
-[ RES5 ]
+[ RES5 ]()
  
 
 **Informal housing**
-[ RES6 ]
+[ RES6 ]()
  
 
 **Commercial and public, unknown type**
-[ COM99 ]
+[ COM99 ]()
  
 
 **Retail trade**
-[ COM1 ]
+[ COM1 ]()
  
 
 **Wholesale trade and storage (warehouse)**
-[ COM2 ]
+[ COM2 ]()
  
 
 **Offices, professional/technical services**
-[ COM3 ]
+[ COM3 ]()
  
 
 **Hospital/medical clinic**
-[ COM4 ]
+[ COM4 ]()
  
 
 **Entertainment**
-[ COM5 ]
+[ COM5 ]()
  
 
 **Public building**
-[ COM6 ]
+[ COM6 ]()
  
 
 **Covered parking garage**
-[ COM7 ]
+[ COM7 ]()
  
 
 **Bus station**
-[ COM8 ]
+[ COM8 ]()
  
 
 **Railway station**
-[ COM9 ]
+[ COM9 ]()
 
 
 **Airport**
-[ COM10 ]
+[ COM10 ]()
  
 
 **Recreation and leisure**
-[ COM11 ]
+[ COM11 ]()
  
 
 **Mixed, unknown type**
-[ MIX99 ]
+[ MIX99 ]()
  
 
 **Mostly residential and commercial**
-[ MIX1 ]
+[ MIX1 ]()
  
 
 **Mostly commercial and residential**
-[ MIX2 ]
+[ MIX2 ]()
  
 
 **Mostly commercial and industrial**
-[ MIX3 ]
+[ MIX3 ]()
  
 
 **Mostly residential and industrial**
-[ MIX4 ]
+[ MIX4 ]()
  
 
 **Mostly industrial and commercial**
-[ MIX5 ]
+[ MIX5 ]()
  
 
 **Mostly industrial and residential**
-[ MIX6 ]
+[ MIX6 ]()
  
 
 **Industrial, unknown type**
-[ IND99 ]
+[ IND99 ]()
  
 
 **Heavy industrial**
-[ IND1 ]
+[ IND1 ]()
  
 
 **Light industrial**
-[ IND2 ]
+[ IND2 ]()
  
 
 **Agriculture, unknown type**
-[ AGR99 ]
+[ AGR99 ]()
  
 
 **Produce storage**
-[ AGR1 ]
+[ AGR1 ]()
  
 
 **Animal shelter**
-[ AGR2 ]
+[ AGR2 ]()
  
 
 **Agricultural processing**
-[ AGR3 ]
+[ AGR3 ]()
  
 
 **Assembly, unknown type**
-[ ASS99 ]
+[ ASS99 ]()
  
 
 **Religious gathering**
-[ ASS1 ]
+[ ASS1 ]()
  
 
 **Arena**
-[ ASS2 ]
+[ ASS2 ]()
  
 
 **Cinema or concert hall**
-[ ASS3 ]
+[ ASS3 ]()
  
 
 **Other gatherings**
-[ ASS4 ]
+[ ASS4 ]()
  
 
 **Government, unknown type**
-[ GOV99 ]
+[ GOV99 ]()
  
 
 **Government, general services**
-[ GOV1 ]
+[ GOV1 ]()
  
 
 **Government, emergency response**
-[ GOV2 ]
+[ GOV2 ]()
  
 
 **Education, unknown type**
-[ EDU99 ]
+[ EDU99 ]()
  
 
 **Pre-school facility**
-[ EDU1 ]
+[ EDU1 ]()
  
 
 **School**
-[ EDU2 ]
+[ EDU2 ]()
  
 
 **College/university, offices and/or classrooms**
-[ EDU3 ]
+[ EDU3 ]()
  
 
 **College/university, research facilities and/or labs**
-[ EDU4 ]
+[ EDU4 ]()
  
