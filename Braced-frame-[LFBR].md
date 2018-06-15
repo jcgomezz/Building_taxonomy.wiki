@@ -17,7 +17,7 @@ Exterior braced frame as a retrofit scheme for a reinforced concrete building, M
 Braced frame (Chevron braces), Seattle, USA (S. Brzev)
 
 ![](https://taxonomy.openquake.org/images/LFBR_NewZealand_Charleson_1_348x261.jpg)
-![](https://taxonomy.openquake.org/images/lfbr_canada_brzev_1_400x261.jpg)
+
 Eccentrically braced steel frame under construction, New Zealand (A. Charleson)
 
 ![](https://taxonomy.openquake.org/images/lfbr_canada_brzev_1_400x261.jpg)
