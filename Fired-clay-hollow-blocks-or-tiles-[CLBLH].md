@@ -14,7 +14,7 @@ Hollow clay masonry blocks and the reinforcing scheme, Chile (Moroni, Gomez, and
 Hollow clay tile masonry construction, Belgrade, Serbia (S. Brzev)
 
 ![](https://taxonomy.openquake.org/images/clblh_albania_scawthorn_1_590x297.jpg)
-
 Fired clay tile masonry wall construction, Albania (C. Scawthorn)
 
+![](https://taxonomy.openquake.org/images/clblh_portugal_brzev_1_400x297.jpg)
 Fired clay hollow blocks as a museum exhibit, Portugal (S. Brzev)
