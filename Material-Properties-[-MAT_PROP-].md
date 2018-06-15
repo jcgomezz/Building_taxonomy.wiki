@@ -1,6 +1,3 @@
-**Unknown concrete technology** 
-[ CT99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Unknown-concrete-technology-%5BCT99%5D)
-
 **Steel connection, unknown**
 [ SC99 ]()
  
