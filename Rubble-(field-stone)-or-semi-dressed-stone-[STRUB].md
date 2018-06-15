@@ -20,3 +20,10 @@ Rubble stone masonry, Maharashtra, India (S. Brzev)
 
 ![](https://taxonomy.openquake.org/images/STRUB_India_Brzev_3_400x317.jpg)
 ![](https://taxonomy.openquake.org/images/STRUB_India_Brzev_2_400x317.jpg)
+Semi-dressed stone masonry, Maharashtra, India (S. Brzev)
+
+![](https://taxonomy.openquake.org/images/strub_chile_mihaldzic_1_400x317.jpg)
+Semi-dressed stone masonry in mud mortar, Chile (S. Mihaldzic)
+![](https://taxonomy.openquake.org/images/strub_marrakesh_morocco_scawthorn_1_343x279.jpg)
+![](https://taxonomy.openquake.org/images/strub_marrakesh_morocco_scawthorn_2_361x199.jpg)
+Rubble stone masonry, Marrakesh, Morocco (C. Scawthorn)
