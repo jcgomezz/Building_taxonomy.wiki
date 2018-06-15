@@ -16,4 +16,5 @@ Hollow clay tile masonry construction, Belgrade, Serbia (S. Brzev)
 ![](https://taxonomy.openquake.org/images/clblh_albania_scawthorn_1_590x297.jpg)
 
 ![](Fired clay tile masonry wall construction, Albania (C. Scawthorn))
+
 Fired clay hollow blocks as a museum exhibit, Portugal (S. Brzev)
