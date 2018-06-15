@@ -1,0 +1,1 @@
+Any masonry type that is known but does not fit the descriptions of the other masonry types in this table.
