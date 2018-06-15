@@ -26,34 +26,34 @@
 [ MEO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Steel,-other-%5BMEO%5D)
 
 **Metal, unknown**
-[ ME99 ]()
+[ ME99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Metal,-unknown-%5BME99%5D)
 
 **Iron**
-[ MEIR ]()
+[ MEIR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Iron-%5BMEIR%5D)
 
 **Metal, other**
-[ MEO ]()
+[ MEO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Metal,-other-%5BMEO%5D)
 
 **Masonry unit, unknown**
-[ MUN99 ]()
+[ MUN99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Masonry-unit,-unknown-%5BMUN99%5D)
 
 **Adobe blocks**
-[ ADO ]()
+[ ADO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Adobe-blocks-%5BADO%5D)
 
 **Stone, unknown technology**
-[ ST99 ]()
+[ ST99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Stone,-unknown-technology-%5BST99%5D)
 
 **Rubble (field stone) or semi-dressed stone**
-[ STRUB ]()
+[ STRUB ](https://github.com/jcgomezz/Building_taxonomy/wiki/Rubble-(field-stone)-or-semi-dressed-stone-%5BSTRUB%5D)
 
 **Dressed Stone**
-[ STDRE ]()
+[ STDRE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Dressed-stone-%5BSTDRE%5D)
 
 **Fired clay unit, unknown type** 
-[ CL99 ]()
+[ CL99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Fired-clay-unit,-unknown-type-%5BCL99%5D)
 
 **Fired clay unit, solid brick**
-[ CLBRS ]()
+[ CLBRS ](https://github.com/jcgomezz/Building_taxonomy/wiki/Fired-clay-solid-bricks-%5BCLBRS%5D)
 
 **Fired clay unit, hollow brick** 
 [ CLBRH ]()
