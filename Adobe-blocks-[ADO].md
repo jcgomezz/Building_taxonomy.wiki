@@ -4,13 +4,13 @@ Sun-dried (or air-dried), unfired mud (clay) masonry, where the clay is cast int
 
 Adobe blocks are commonly used for single-family housing in Peru (N. Tarque)
 
-https://taxonomy.openquake.org/terms/images/ado_cuzco_peru_brzev_1_333x277.jpg
+![](https://taxonomy.openquake.org/terms/images/ado_cuzco_peru_brzev_1_333x277.jpg)
 
 ![](https://taxonomy.openquake.org/terms/images/ado_iran_bakshi_ghannad_yekrangnia_1_282x211.png)
 
 Adobe house, Iran (A. Bakshi, M.A.Ghannad, and M. Yekrangnia)
 
-https://taxonomy.openquake.org/terms/images/ado_tajikistan_niyazov_1_313x235.jpg
+![](https://taxonomy.openquake.org/terms/images/ado_tajikistan_niyazov_1_313x235.jpg)
 
 Adobe construction, Tajikistan (J. Niyazov)
 
