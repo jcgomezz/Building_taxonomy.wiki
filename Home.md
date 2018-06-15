@@ -5,7 +5,7 @@
 
 2. Material Technology [ MAT_TECH ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-Technology-%5B-MAT_TECH-%5D)
 
-3. Material Properties [ MAT_PROP ]()
+3. Material Properties [ MAT_PROP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-Properties-%5B-MAT_PROP-%5D)
 
 4. Type of Lateral Load Resisting System [ LLRS ]()
 
