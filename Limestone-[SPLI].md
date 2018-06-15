@@ -16,7 +16,7 @@ Limestone wall construction, school building, Nepal (M. Schildkamp)
 
 Limestone masonry, multi-family housing, Kingston, Ontario, Canada (J. Lee)
 
-![](https://taxonomy.openquake.org/images/spli_canada_lee_2_200x255.jpg)
+![](https://taxonomy.openquake.org/images/spli_algeria_farsi_1_400x185.jpg)
 
 Limestone masonry, single-family home, Kingston, Ontario, Canada (J. Lee)
 
