@@ -1,0 +1,1 @@
+It is clear that the structure is steel, but the type of steel connections is unknown. The connections are not visible or there is insufficient information to determine their type.
