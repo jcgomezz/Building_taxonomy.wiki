@@ -9,3 +9,5 @@ It is difficult to identify type of earthen construction when the walls are cove
 Older low-rise masonry buildings in Chile are of adobe construction (see the exposed portion of the wall); adobe is NOT considered to be an earthen construction (it is a masonry construction technology) (S. Brzev)
 
 ![](https://taxonomy.openquake.org/images/et99_peru_brzev_1_265x240.jpg)
+
+Many buildings in Peru are of adobe construction; adobe is NOT considered as earthen construction (it is a masonry construction technology) (S. Brzev)
