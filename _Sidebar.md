@@ -8,41 +8,40 @@
 
 2. Material Technology [ MAT_TECH ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-Technology-%5B-MAT_TECH-%5D)
 
-3. Material Properties [ MAT_PROP ]()
+3. Material Properties [ MAT_PROP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-Properties-%5B-MAT_PROP-%5D)
 
-4. Type of Lateral Load Resisting System [ LLRS ]()
+4. Type of Lateral Load Resisting System [ LLRS ](https://github.com/jcgomezz/Building_taxonomy/wiki/Type-of-Lateral-Load-Resisting-System-%5B-LLRS-%5D)
 
-5. System Ductility [ LLRS_DUCT ]()
+5. System Ductility [ LLRS_DUCT ](https://github.com/jcgomezz/Building_taxonomy/wiki/System-Ductility-%5B-LLRS_DUCT-%5D)
 
-6. Floor System Material [ FLOOR_MAT ]()
+6. Floor System Material [ FLOOR_MAT ](https://github.com/jcgomezz/Building_taxonomy/wiki/Floor-System-Material-%5B-FLOOR_MAT-%5D)
 
-7. Floor system type [ FLOOR_TYPE ]()
+7. Floor system type [ FLOOR_TYPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Floor-system-type-%5B-FLOOR_TYPE-%5D)
 
-8. Floor Connection [ FLOOR_CONN ]()
+8. Floor Connection [ FLOOR_CONN ](https://github.com/jcgomezz/Building_taxonomy/wiki/Floor-Connection-%5B-FLOOR_CONN-%5D)
 
-9. Occupancy [ OCCUPCY ]()
+9. Occupancy [ OCCUPCY ](https://github.com/jcgomezz/Building_taxonomy/wiki/Occupancy-%5B-OCCUPCY-%5D)
 
-10. Building occupancy class - detail [ OCCUPCY_DT ]()
+10. Building occupancy class - detail [ OCCUPCY_DT ](https://github.com/jcgomezz/Building_taxonomy/wiki/Building-occupancy-class---detail-%5BOCCUPCY_DT%5D)
 
-11. Building Position within a Block [ POSITION ]()
+11. Building Position within a Block [ POSITION ](https://github.com/jcgomezz/Building_taxonomy/wiki/Building-Position-within-a-Block-%5B-POSITION-%5D)
 
-12. Shape of the Building Plan [ PLAN_SHAPE ]()
+12. Shape of the Building Plan [ PLAN_SHAPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Shape-of-the-Building-Plan-%5B-PLAN_SHAPE-%5D)
 
-13. Regular or irregular [ STR_IRREG ]()
+13. Regular or irregular [ STR_IRREG ](https://github.com/jcgomezz/Building_taxonomy/wiki/Regular-or-irregular-%5B-STR_IRREG-%5D)
 
-14. Plan Irregularity [ STR_HIR ]()
+14. Plan Irregularity [ STR_HIR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Plan-Irregularity-%5B-STR_HIR-%5D)
 
-15. Vertical Irregularity [ STR_VEIR ]()
+15. Vertical Irregularity [ STR_VEIR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Vertical-Irregularity-%5B-STR_VEIR-%5D)
 
-16. Exterior Walls [ NONSTRCEXW ]()
+16. Exterior Walls [ NONSTRCEXW ](https://github.com/jcgomezz/Building_taxonomy/wiki/Exterior-Walls-%5B-NONSTRCEXW-%5D)
 
-17. Roof shape [ ROOF_SHAPE ]()
+17. Roof shape [ ROOF_SHAPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-shape-%5B-ROOF_SHAPE-%5D)
 
-18. Roof system type [ ROOFSYSTYP ]()
+18. Roof system type [ ROOFSYSTYP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-system-type-%5B-ROOFSYSTYP-%5D)
 
-19. Roof system material [ ROOFSYSMAT ]()
+19. Roof system material [ ROOFSYSMAT ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-system-material-%5B-ROOFSYSMAT-%5D)
 
-20. Roof covering [ ROOFCOVMAT ]()
+20. Roof covering [ ROOFCOVMAT ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-covering-%5B-ROOFCOVMAT-%5D)
 
-21. Roof connections [ ROOF_CONN ]()
-
+21. Roof connections [ ROOF_CONN ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-connections-%5B-ROOF_CONN-%5D)
