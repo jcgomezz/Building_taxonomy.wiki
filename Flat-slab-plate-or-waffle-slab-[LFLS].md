@@ -32,7 +32,6 @@ Reinforced concrete flat slab system (note column capitals), Vancouver, Canada (
 Reinforced concrete flat slab with a column capital, London, UK (S. Brzev)
 
 ![](https://taxonomy.openquake.org/images/LFLS_Australia_Charleson_1_400x303.jpg)
-![](https://taxonomy.openquake.org/images/lfls_canada_brzev_8_400x303.jpg)
 
 Flat slab, Australia - note drop panels beneath the slab (A. Charleson)
 
@@ -40,23 +39,24 @@ Flat slab, Australia - note drop panels beneath the slab (A. Charleson)
 
 Slab band system, Canada (S. Brzev)
 
-A reinforced concrete building with flat slabs under construction, Kenya (K. Jaiswal)
+![](https://taxonomy.openquake.org/images/LFLS_Kenya_Jaiswal_1_400x303.jpg)
 
 A reinforced concrete building with flat plate system under construction, Kenya (K. Jaiswal)
 
-![](https://taxonomy.openquake.org/images/LFLS_Kenya_Jaiswal_1_400x303.jpg)
+![](https://taxonomy.openquake.org/images/lfls_canada_brzev_2_400x303.jpg)
 
 Reinforced concrete flat slab under construction, Canada (S. Brzev)
 
-![](https://taxonomy.openquake.org/images/lfls_canada_brzev_2_400x303.jpg)
+![](https://taxonomy.openquake.org/images/lfls_usa_brzev_1_327x245.jpg)
+![](https://taxonomy.openquake.org/images/lfls_usa_brzev_2_278x218.jpg)
 
 Reinforced concrete parking garage with flat slab system, USA (S. Brzev)
 
-![](https://taxonomy.openquake.org/images/lfls_usa_brzev_1_327x245.jpg)
-](https://taxonomy.openquake.org/images/lfls_brzev_canada_7_375x250.jpg)
+![](https://taxonomy.openquake.org/images/lfls_brzev_canada_7_375x250.jpg)
+
 This reinforced concrete building has a waffle slab system, Vancouver, Canada (S. Brzev)
 
-
 ![](https://taxonomy.openquake.org/images/lfls_brzev_usa_2_354x278.jpg)
+![](https://taxonomy.openquake.org/images/LFLS_Brzev_USA_3.JPG_264x198.jpg)
 
 A reinforced concrete waffle slab, Eugene, USA (S. Brzev)
