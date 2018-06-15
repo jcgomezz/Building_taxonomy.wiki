@@ -1,0 +1,1 @@
+It is clear that mortar is used in between masonry units, but the type of mortar is unknown. The mortar may be hidden, as in the case of a plastered wall, or information about it is unavailable.
