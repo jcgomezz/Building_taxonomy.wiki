@@ -62,66 +62,66 @@
 [ CLBLH ](https://github.com/jcgomezz/Building_taxonomy/wiki/Fired-clay-hollow-blocks-or-tiles-%5BCLBLH%5D)
 
 **Concrete blocks, unknown type**
-[ CB99 ]()
+[ CB99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Concrete-blocks,-unknown-type-%5BCB99%5D)
 
 **Concrete blocks, solid**
-[ CBS ]()
+[ CBS ](https://github.com/jcgomezz/Building_taxonomy/wiki/Concrete-blocks,-solid-%5BCBS%5D)
 
 **Concrete blocks, hollow**
-[ CBH ]()
+[ CBH ](https://github.com/jcgomezz/Building_taxonomy/wiki/Concrete-blocks,-hollow-%5BCBH%5D)
 
 **Masonry units, other**
-[ MO ]()
+[ MO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Masonry-unit,-other-%5BMO%5D)
 
 **Masonry reinforcement, unknown**
-[ MR99 ]()
+[ MR99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Masonry-unit,-other-%5BMO%5D)
 
 **Steel-reinforced** 
-[ RS ]()
+[ RS ](https://github.com/jcgomezz/Building_taxonomy/wiki/Steel-reinforced-%5BRS%5D)
 
 **Wood-reinforced**
-[ RW ]()
+[ RW ](https://github.com/jcgomezz/Building_taxonomy/wiki/Wood-reinforced-%5BRW%5D)
 
 **Bamboo-, cane- or rope-reinforced**
-[ RB ]()
+[ RB ](https://github.com/jcgomezz/Building_taxonomy/wiki/Bamboo,-cane-or-rope-reinforced-%5BRB%5D)
 
 **Fibre reinforcing mesh**
-[ RCM ]()
+[ RCM ](https://github.com/jcgomezz/Building_taxonomy/wiki/Fibre-reinforcing-mesh-%5BRCM%5D)
 
 **Reinforcing concrete bands**
-[ RCB ]()
+[ RCB ](https://github.com/jcgomezz/Building_taxonomy/wiki/Reinforced-concrete-bands-%5BRCB%5D)
 
 **Unknown earth technology**
-[ ET99 ]()
+[ ET99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Unknown-earth-technology-%5BET99%5D)
 
 **Rammed earth**
-[ ETR ]()
+[ ETR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Rammed-earth-%5BETR%5D)
 
 **Cob or wet construction**
-[ ETC ]()
+[ ETC ](https://github.com/jcgomezz/Building_taxonomy/wiki/Cob-or-wet-construction-%5BETC%5D)
 
 **Earth technology, other**
-[ ETO ]()
+[ ETO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Earth-technology,-other-%5BETO%5D)
 
 **Wood, unknown**
-[ W99 ]()
+[ W99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Wood,-unknown-%5BW99%5D)
 
 **Heavy wood**
-[ WHE ]()
+[ WHE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Heavy-wood-%5BWHE%5D)
 
 **Light wood members**
-[ WLI ]()
+[ WLI ](https://github.com/jcgomezz/Building_taxonomy/wiki/Light-wood-members-%5BWLI%5D)
 
 **Solid wood**
-[ WS ]()
+[ WS ](https://github.com/jcgomezz/Building_taxonomy/wiki/Solid-wood-%5BWS%5D)
 
 **Wattle and daub**
-[ WWD ]()
+[ WWD ](https://github.com/jcgomezz/Building_taxonomy/wiki/Wattle-and-daub-%5BWWD%5D)
 
 **Bamboo**
-[ WBB ]()
+[ WBB ](https://github.com/jcgomezz/Building_taxonomy/wiki/Bamboo-%5BWBB%5D)
 
 **Wood, other**
-[ WO ]()
+[ WO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Wood,-other-%5BWO%5D)
 
 
