@@ -12,7 +12,7 @@ Loadbearing masonry walls built using limestone - note hewn stones in the corner
 
 Limestone wall construction, school building, Nepal (M. Schildkamp)
 
-![](https://taxonomy.openquake.org/images/spli_canada_lee_1_400x255.jpg)
+![](https://taxonomy.openquake.org/images/spli_algeria_farsi_1_400x185.jpg)
 
 Limestone masonry, multi-family housing, Kingston, Ontario, Canada (J. Lee)
 
