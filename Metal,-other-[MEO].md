@@ -1,0 +1,1 @@
+Any metal construction type that is known (and is not steel) but does not fit the descriptions of the other metal construction types in this table.
