@@ -1,0 +1,1 @@
+It is clear that the floor structure is made from masonry, but the type of masonry system is unknown. The system may be hidden, or information about it is unavailable.
