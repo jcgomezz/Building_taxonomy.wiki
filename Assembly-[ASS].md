@@ -1,0 +1,1 @@
+The building is a place of worship or a membership organization such as a club or society.
