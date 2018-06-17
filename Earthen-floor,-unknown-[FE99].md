@@ -1,0 +1,1 @@
+It is clear that the floor structure is made from earthen construction, but the type of earthen construction system is unknown. The system may be hidden, or information about it is unavailable.
