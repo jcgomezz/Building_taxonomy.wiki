@@ -2,59 +2,59 @@ Classifies floor structural systems according to materials and methods of constr
 [ source: online GEM taxonomy glossary ]
 
 **Masonry floor, unknown**
-[ FM99 ]()
+[ FM99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Masonry-floor,-unknown-%5BFM99%5D)
  
 
 **Vaulted masonry floor**
-[ FM1 ]()
+[ FM1 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Vaulted-masonry-floor-%5BFM1%5D)
  
 
 **Shallow-arched masonry floor**
-[ FM2 ]()
+[ FM2 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Shallow-arched-masonry-floor-%5BFM2%5D)
  
 
 **Composite cast-in-place reinforced concrete and masonry floor system**
-[ FM3 ]()
+[ FM3 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Composite-cast-in-place-reinforced-concrete-and-masonry-floor-system-%5BFM3%5D)
  
 
 **Earthen floor, unknown**
-[ FE99 ]()
+[ FE99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Earthen-floor,-unknown-%5BFE99%5D)
  
 
 **Concrete floor, unknown**
-[ FC99 ]()
+[ FC99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Concrete-floor,-unknown-%5BFC99%5D)
  
 
 **Cast-in-place beamless reinforced concrete floor**
-[ FC1]()
+[ FC1](https://github.com/jcgomezz/Building_taxonomy/wiki/Cast-in-place-beamless-reinforced-concrete-floor-%5BFC1%5D)
  
 
 **Cast-in-place beam-supported reinforced concrete floor**
-[ FC2]()
+[ FC2](https://github.com/jcgomezz/Building_taxonomy/wiki/Cast-in-place-beam-supported-reinforced-concrete-floor-%5BFC2%5D)
  
 
 **Precast concrete floor with reinforced concrete topping**
-[ FC3]()
+[ FC3](https://github.com/jcgomezz/Building_taxonomy/wiki/Precast-concrete-floor-with-reinforced-concrete-topping-%5BFC3%5D)
  
 
 **Precast concrete floor without reinforced concrete topping**
-[ FC4]()
+[ FC4](https://github.com/jcgomezz/Building_taxonomy/wiki/Precast-concrete-floor-without-reinforced-concrete-topping-%5BFC4%5D)
  
 
 **Metal floor, unknown**
-[ FME99 ]()
+[ FME99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Metal-floor,-unknown-%5BFME99%5D)
  
 
 **Metal beams, trusses, or joists supporting light flooring**
-[ FME1 ]()
+[ FME1 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Metal-beams,-trusses-or-joists-supporting-light-flooring-%5BFME1%5D)
  
 
 **Metal floor beams supporting precast concrete slabs**
-[ FME2 ]()
+[ FME2 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Metal-floor-beams-supporting-precast-concrete-slabs-%5BFME2%5D)
  
 
 **Composite steel deck and concrete slabs**
-[ FME3 ]()
+[ FME3 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Composite-steel-floor-deck-and-concrete-slab-%5BFME3%5D)
  
 
 **Wooden floor, unknown**
