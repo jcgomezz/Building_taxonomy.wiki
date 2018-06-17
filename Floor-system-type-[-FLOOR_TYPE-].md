@@ -58,21 +58,21 @@ Classifies floor structural systems according to materials and methods of constr
  
 
 **Wooden floor, unknown**
-[ FW99 ]()
+[ FW99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Wooden-floor,-unknown-%5BFW99%5D)
  
 
 **Wooden beams or trusses and joists supporting light flooring**
-[ FW1 ]()
+[ FW1 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Wooden-beams-or-trusses-and-joists-supporting-light-flooring-%5BFW1%5D)
  
 
 **Wooden beams or trusses and joists supporting heavy flooring**
-[ FW2 ]()
+[ FW2 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Wooden-beams-or-trusses-and-joists-supporting-heavy-flooring-%5BFW2%5D)
  
 
-**Wood-based sheets on josts or beams**
-[ FW3 ]()
+**Wood-based sheets on joists or beams**
+[ FW3 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Wood-based-sheets-on-joists-or-beams-%5BFW3%5D)
  
 
 **Plywood panels or other light-weight panels for floor**
-[ FW4 ]()
+[ FW4 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Plywood-panels-or-other-light-weight-panels-for-floor-%5BFW4%5D)
  
