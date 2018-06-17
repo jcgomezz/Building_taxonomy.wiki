@@ -2,33 +2,33 @@ The material is that from which the floor is primarily constructed. Do not inclu
 [ source: online GEM taxonomy glossary ] 
 
 **No elevated or suspended floor material (single-storey building)**
-[ FN ]()
+[ FN ](https://github.com/jcgomezz/Building_taxonomy/wiki/No-elevated-or-suspended-floor-material-%5BFN%5D)
  
 
 **Floor material unknown**
-[ F99 ]()
+[ F99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Floor-material,-unknown-%5BF99%5D)
  
 
 **Masonry floor**
-[ FM ]()
+[ FM ](https://github.com/jcgomezz/Building_taxonomy/wiki/Masonry-floor-%5BFM%5D)
  
 
 **Earthen floor**
-[ FE ]()
+[ FE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Earthen-floor-%5BFE%5D)
  
 
 **Concrete floor**
-[ FC ]()
+[ FC ](https://github.com/jcgomezz/Building_taxonomy/wiki/Concrete-floor-%5BFC%5D)
  
 
 **Metal floor**
-[ FME ]()
+[ FME ](https://github.com/jcgomezz/Building_taxonomy/wiki/Metal-floor-%5BFME%5D)
  
 
 **Wooden floor**
-[ FW ]()
+[ FW ](https://github.com/jcgomezz/Building_taxonomy/wiki/Wooden-floor-%5BFW%5D)
  
 
 **Floor material, other**
-[ FW ]()
+[ FW ](https://github.com/jcgomezz/Building_taxonomy/wiki/Floor-material,-other-%5BFO%5D)
  
