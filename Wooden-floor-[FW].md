@@ -1,0 +1,1 @@
+The floor structure is constructed of wood. Note that this refers to the structure, and not wood overlay flooring or plywood sheet laid over a different structural material.
