@@ -1,41 +1,41 @@
 The type of activity (function) that the building is used for. This does not refer directly to the number of occupants.
 
 **Unknown occupancy**
-[ OC99 ]()
+[ OC99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Unknown-occupancy-type-%5BOC99%5D)
  
 
 **Residential**
-[ RES ]()
+[ RES ](https://github.com/jcgomezz/Building_taxonomy/wiki/Residential-%5BRES%5D)
  
 
 **Commercial and public**
-[ COM ]()
+[ COM ](https://github.com/jcgomezz/Building_taxonomy/wiki/Commercial-and-public-%5BCOM%5D)
  
 
 **Mixed use**
-[ MIX ]()
+[ MIX ](https://github.com/jcgomezz/Building_taxonomy/wiki/Mixed-use-%5BMIX)
  
 
 **Industrial**
-[ IND ]()
+[ IND ](https://github.com/jcgomezz/Building_taxonomy/wiki/Industrial-%5BIND%5D)
  
 
 **Agriculture**
-[ AGR ]()
+[ AGR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Agriculture-%5BAGR%5D)
  
 
 **Assembly**
-[ ASS ]()
+[ ASS ](https://github.com/jcgomezz/Building_taxonomy/wiki/Assembly-%5BASS%5D)
  
 
 **Government**
-[ GOV ]()
+[ GOV ](https://github.com/jcgomezz/Building_taxonomy/wiki/Government-%5BGOV%5D)
  
 
 **Education**
-[ EDU ]()
+[ EDU ](https://github.com/jcgomezz/Building_taxonomy/wiki/Education-%5BEDU%5D)
  
 
 **Other occupancy type**
-[ OCO ]()
+[ OCO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Other-occupancy-type-%5BOCO%5D)
  
