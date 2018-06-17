@@ -1,0 +1,1 @@
+The building is mainly used for commercial and public purposes, including retail, storage, sports facilities, hospitals, libraries and museums.
