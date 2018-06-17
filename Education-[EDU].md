@@ -1,0 +1,1 @@
+The building is mainly used for education, including schools and universities.
