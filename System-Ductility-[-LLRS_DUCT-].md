@@ -6,17 +6,17 @@ According to the conventional seismic design approach, buildings are designed fo
 [ source: online GEM taxonomy glossary ]
 
 **Ductility unknown**
-[ DU99 ]()
+[ DU99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Ductility-unknown-%5BDU99%5D)
  
 
 **Ductile**
-[ DUC ]()
+[ DUC ](https://github.com/jcgomezz/Building_taxonomy/wiki/Ductile-%5BDUC%5D)
  
 
 **Non-ductile**
-[ DNO ]()
+[ DNO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Non-ductile-%5BDNO%5D)
  
 
 **Equipped with base isolation and/or energy dissipation devices**
-[ DBD ]()
+[ DBD ](https://github.com/jcgomezz/Building_taxonomy/wiki/Equipped-with-base-isolation-and-or-energy-dissipation-devices-%5BDBD%5D)
  
