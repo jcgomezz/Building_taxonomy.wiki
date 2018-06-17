@@ -1,0 +1,1 @@
+The floor structure material is known, but they do not fit within any of the definitions in this table.
