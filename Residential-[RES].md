@@ -1,0 +1,1 @@
+The building is mainly used as housing.
