@@ -1,0 +1,1 @@
+The floor structure is of earthen construction.
