@@ -1,0 +1,1 @@
+The floor structure is constructed of metal. Note that this refers to the structure, and not any lightweight sheet flooring (such as plywood) that might be present.
