@@ -1,0 +1,1 @@
+The building is used by national or local government and includes office buildings and facilities involved in emergency management. Medical and educational facilities are not included in this category.
