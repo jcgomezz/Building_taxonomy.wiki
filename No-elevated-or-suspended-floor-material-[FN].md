@@ -1,0 +1,1 @@
+The building is a single storey building with no floors above ground floor level, and the ground floor level is not elevated above grade.
