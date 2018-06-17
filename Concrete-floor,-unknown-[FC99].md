@@ -1,0 +1,1 @@
+It is clear that the floor structure is made from concrete, but the type of concrete system is unknown. The system may be hidden, or information about it is unavailable.
