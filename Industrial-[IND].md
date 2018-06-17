@@ -1,0 +1,1 @@
+The building is used for industrial processes and manufacturing.
