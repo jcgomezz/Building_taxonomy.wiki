@@ -2,13 +2,13 @@ Classifies floor connections that transfer in-plane forces of floor diaphragms t
 [ source: online GEM taxonomy glossary ]
 
 **Floor-wall diaphragm connection unknown**
-[ FWC99 ]()
+[ FWC99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Floor-wall-diaphragm-connection-unknown-%5BFWC99%5D)
  
 
 **Floor-wall diaphragm connection not provided**
-[ FWCN ]()
+[ FWCN ](https://github.com/jcgomezz/Building_taxonomy/wiki/Floor-wall-diaphragm-connection-not-provided-%5BFWCN%5D)
  
 
 **Floor-wall diaphragm connection present**
-[ FWCP ]()
+[ FWCP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Floor-wall-diaphragm-connection-present-%5BFWCP%5D)
  
