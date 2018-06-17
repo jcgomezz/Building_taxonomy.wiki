@@ -1,0 +1,1 @@
+It is clear that the floor structure is made from metal, but the type of metal structural system is unknown. The system may be hidden, or information about it is unavailable.
