@@ -36,13 +36,13 @@ In some cases this will be the same material as "Material of the lateral load re
  
 
 **Plastic/vinyl exterior walls, various**
-[ EWPL ]()
+[ EWPL ](https://github.com/jcgomezz/Building_taxonomy/wiki/Plastic-vinyl-exterior-walls,-various-%5BEWPL%5D)
  
 
 **Cement-based boards for exterior walls**
-[ EWCB ]()
+[ EWCB ](https://github.com/jcgomezz/Building_taxonomy/wiki/Cement-based-boards-for-exterior-walls-%5BEWCB%5D)
  
 
 **Material of exterior walls, other**
-[ EWO ]()
+[ EWO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-of-exterior-walls,-other-%5BEWO%5D)
  
