@@ -1,0 +1,1 @@
+It is clear that the building is used for education, but the exact type of educational use is unknown.
