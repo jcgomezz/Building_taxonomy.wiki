@@ -1,0 +1,1 @@
+The building is mixed use, a mixture of residential and commercial. The majority of the floor area is for residential use.
