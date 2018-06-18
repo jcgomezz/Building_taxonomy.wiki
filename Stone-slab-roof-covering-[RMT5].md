@@ -1,0 +1,1 @@
+Flat roofs that are covered with stone slabs (other than slate).
