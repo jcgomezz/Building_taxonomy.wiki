@@ -1,0 +1,1 @@
+A building or group of buildings where trains stop, for loading and unloading of passengers, and  buildings used for the loading and unloading of freight trains. This does not include covered sheds for storage and maintenance of trains.
