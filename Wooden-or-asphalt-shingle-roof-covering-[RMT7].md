@@ -3,6 +3,7 @@ Wooden shingles are usually split wood, overlapping and fastened to wood battens
 ![](https://taxonomy.openquake.org/images/rmt7_usa_krstic_1_290x208.jpg)
 
 Wooden shingle roof covering, USA (S. Krstic)
+
 ![](https://taxonomy.openquake.org/images/rmt7_canada_brzevs_1_332x201.jpg)
 ![](https://taxonomy.openquake.org/images/rmt7_canada_brzev_2_285x144.jpg)
 
