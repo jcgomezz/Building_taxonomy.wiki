@@ -1,0 +1,1 @@
+Any school-age educational centre. Includes government-owned and private schools.
