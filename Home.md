@@ -1,4 +1,11 @@
 ## Welcome to the Building_taxonomy wiki!
+
+Authors: Luke Allen, Andrew Charleson, Svetlana Brzev, and Charles Scawthorn
+
+This online Glossary explains around 400 terms contained in the GEM Building Taxonomy v 2.0 and nearly 700 images.
+Text description of each term is accompanied by illustrations (photos and/or drawings) where possible.
+
+
 **Glossary for GEM Taxonomy V 3.0**
 
 1. Material of Lateral Load Resisting System [ MAT_TYPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-of-Lateral-Load-Resisting-System-%5B-MAT_TYPE-%5D)
