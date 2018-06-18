@@ -1,0 +1,1 @@
+It is clear that the roof structure is made from wood, but the type of wooden structural system is unknown. The system may be hidden, or information about it is unavailable.
