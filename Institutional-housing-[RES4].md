@@ -1,0 +1,1 @@
+Group housing; including military, college, prisons, and nursing homes.
