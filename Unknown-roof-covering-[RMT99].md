@@ -1,0 +1,1 @@
+The type of roof covering is unknown. There is insufficient information available or it is not visible from a survey.
