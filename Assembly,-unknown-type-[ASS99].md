@@ -1,0 +1,1 @@
+It is clear that the building is a building used for religion or non-profit organisations, but the exact type of this use is unknown.
