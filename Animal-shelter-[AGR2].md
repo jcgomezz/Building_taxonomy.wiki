@@ -1,0 +1,1 @@
+A building in which animals are reared, or where they take shelter.
