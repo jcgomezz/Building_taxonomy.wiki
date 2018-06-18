@@ -1,0 +1,1 @@
+All types of plastic cladding. Includes plastic siding, corrugated plastic sheet.
