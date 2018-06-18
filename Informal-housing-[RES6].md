@@ -1,0 +1,1 @@
+Any form of shelter or settlement which is illegal, falls outside of government control or regulation, or is not afforded protection by the state.
