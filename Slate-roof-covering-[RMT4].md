@@ -1,0 +1,5 @@
+Tiles of slate, foliated, homogeneous metamorphic rock derived from an original shale-type sedimentary rock composed of clay or volcanic ash. These tiles are usually thin and dark grey in colour. Overlapping and usually fastened to wood battens.
+
+![](https://taxonomy.openquake.org/images/rmt4_canada_ojdrovicn_1_400x312.jpg)
+
+Slate roof tiles, Canada (Ojdrovic Engineering)
