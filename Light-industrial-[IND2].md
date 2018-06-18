@@ -1,0 +1,1 @@
+Factories and facilities considered as light industry. E.g. Factories, telecommunications, textiles, transportation services, utilities.
