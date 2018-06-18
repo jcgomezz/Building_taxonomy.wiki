@@ -1,0 +1,1 @@
+Buildings used for higher education and vocational training. Group housing, e.g. college residences, is not included in this category: refer to Institutional housing.
