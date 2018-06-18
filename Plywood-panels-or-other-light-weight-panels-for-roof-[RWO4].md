@@ -1,0 +1,1 @@
+Panels are supported on beams or bearing walls (possibly stressed-skin).
