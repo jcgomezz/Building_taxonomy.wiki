@@ -2,32 +2,32 @@ The general classification of the material of the roof system. Roof system is th
 [ source: online GEM taxonomy glossary ]
 
 **Roof material, unknown**
-[ R99 ]()
+[ R99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-material,-unknown-%5BR99%5D)
  
 
 **Masonry roof**
-[ RM ]()
+[ RM ](https://github.com/jcgomezz/Building_taxonomy/wiki/Masonry-roof-%5BRM%5D)
  
 
 **Earthen roof**
-[ RE ]()
+[ RE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Earthen-roof-%5BRE%5D)
  
 
 **Concrete roof**
-[ RC ]()
+[ RC ](https://github.com/jcgomezz/Building_taxonomy/wiki/Concrete-roof-%5BRC%5D)
  
 
 **Metal roof**
-[ RME ]()
+[ RME ](https://github.com/jcgomezz/Building_taxonomy/wiki/Metal-roof-%5BRME%5D)
  
 
 **Wooden roof**
-[ RWO ]()
+[ RWO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Wooden-roof,-unknown-%5BRWO99%5D)
  
 
 **Fabric roof**
-[ RFA ]()
+[ RFA ](https://github.com/jcgomezz/Building_taxonomy/wiki/Fabric-%5BRFA%5D)
  
 
 **Roof material, other**
-[ RO ]()
+[ RO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-material,-other-%5BRO%5D)
