@@ -1,0 +1,1 @@
+A lightweight wheeled trailer home that can be towed, and that provides temporary or permanent accommodation. This does not include motorised trucks or camper vans.
