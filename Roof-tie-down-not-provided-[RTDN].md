@@ -1,0 +1,1 @@
+There are no connections that provide vertical attachment of roof to walls in order to restrain roof from wind lift-off, or the connections are considered to be inadequate.
