@@ -1,0 +1,1 @@
+Examples: gallery, museum, monument building, library
