@@ -1,0 +1,1 @@
+The roof shape is unknown. There is insufficient information available and  the roof shape is not observable from the survey.
