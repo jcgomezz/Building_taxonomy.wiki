@@ -1,0 +1,1 @@
+It is clear that the building is a commercial building, but the exact type of commercial use is unknown.
