@@ -50,19 +50,19 @@ Detail on the ocuopancy type
  
 
 **Informal housing**
-[ RES6 ]()
+[ RES6 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Informal-housing-%5BRES6%5D)
  
 
 **Commercial and public, unknown type**
-[ COM99 ]()
+[ COM99 ](https://taxonomy.openquake.org/terms/commercial-and-public-unknown-type--com99)
  
 
 **Retail trade**
-[ COM1 ]()
+[ COM1 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Retail-trade-%5BCOM1%5D)
  
 
 **Wholesale trade and storage (warehouse)**
-[ COM2 ]()
+[ COM2 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Wholesale-trade-and-storage-(warehouse)-%5BCOM2%5D)
  
 
 **Offices, professional/technical services**
