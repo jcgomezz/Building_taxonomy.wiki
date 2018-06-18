@@ -1,0 +1,1 @@
+Two residential units joined together. Can be stacked vertically, or joined horizontally as two semi-detached houses.
