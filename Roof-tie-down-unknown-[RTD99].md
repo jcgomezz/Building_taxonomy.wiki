@@ -1,0 +1,1 @@
+It is not known whether connections are present that provide vertical attachment of roof to walls in order to restrain roof from wind lift-off. There is insufficient information available or the connections are not visible from a survey.
