@@ -1,0 +1,1 @@
+The building has a fabric roof. Fabric is defined in this case as a textile material, woven or otherwise bonded into a thin flexible sheet. Examples of fabric roofs include tensile membranes, inflatable roofs, and other types of fabric roofs such as plastic sheet, tarpaulin, canvas sheeting.
