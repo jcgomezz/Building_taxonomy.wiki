@@ -1,0 +1,1 @@
+A building used for any agricultural process. This includes sorting of produce, milking of cows, abattoirs.
