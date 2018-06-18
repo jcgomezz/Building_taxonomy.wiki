@@ -1,0 +1,1 @@
+A building used for the storage of agricultural produce. It includes grain storage, hay, silage, fruit, vegetables.
