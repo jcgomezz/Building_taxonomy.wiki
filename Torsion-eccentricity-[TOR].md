@@ -19,6 +19,7 @@ Torsional effects develop in corner buildings or open front buildings, such as s
 An open front building (fire station), Vancouver, Canada (S. Brzev)
 
 ![](https://taxonomy.openquake.org/images/tor_usa_nisee_1_317x213.jpg)
+![](https://taxonomy.openquake.org/images/tor_usa_nisee_1-1_248x223.jpg)
 
 Collapse of the J.C. Penney building in the 1964 Anchorage, USA earthquake was attributed to torsional effects. Shear walls existed mostly along south and west facade. There were no shear walls in the north facade, which was covered by precast concrete panels, and there was a partial shear wall in the east facade. Torsional effects caused collapse of the east wall, and progressive collapse in the south and west walls. The photo shows east facade of the building after the earthquake, and the drawing shows a building plan (Courtesy of the NISEE, University of California, Berkeley, and U.S. National Research Council)
 
