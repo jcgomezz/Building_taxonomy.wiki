@@ -1,0 +1,1 @@
+The shape of the building plan is unknown. There is insufficient information available or the shape of the plan is not visible from a survey.
