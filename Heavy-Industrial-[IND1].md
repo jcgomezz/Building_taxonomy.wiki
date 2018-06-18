@@ -1,0 +1,1 @@
+Factories and facilities considered as heavy industry. E.g. Oil and petrochemical, power generation and distribution, pulp and paper.
