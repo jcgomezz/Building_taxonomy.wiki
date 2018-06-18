@@ -1,0 +1,1 @@
+A building or group of buildings that accompany a landing strip for aircraft, for loading and unloading of passengers.
