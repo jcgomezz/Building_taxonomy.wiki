@@ -1,0 +1,1 @@
+Lightweight fibre cement/asbestos sheet tiles, or pressed metal tiles. Overlapping and usually fastened to wood battens.
