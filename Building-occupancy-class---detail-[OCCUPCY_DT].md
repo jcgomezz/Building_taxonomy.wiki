@@ -2,7 +2,7 @@
 Detail on the ocuopancy type
 
 **Residential, unknown type**
-[ RES99 ]()
+[ RES99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Residential,-unknown-type-%5BRES99%5D)
  
 
 **Single dwelling**
@@ -10,43 +10,43 @@ Detail on the ocuopancy type
  
 
 **Multi-unit, unknown type**
-[ RES2 ]()
+[ RES2 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Multi-unit,-unknown-type-%5BRES2%5D)
  
 
 **2 Units (duplex)**
-[ RES2A ]()
+[ RES2A ](https://github.com/jcgomezz/Building_taxonomy/wiki/2-Units-(duplex)-%5BRES2A%5D)
  
 
 **3-4 Units**
-[ RES2B ]()
+[ RES2B ](https://github.com/jcgomezz/Building_taxonomy/wiki/3-4-Units-%5BRES2B%5D)
  
 
 **5-9 Units**
-[ RES2C ]()
+[ RES2C ](https://github.com/jcgomezz/Building_taxonomy/wiki/5-9-Units-%5BRES2C)
  
 
 **10-19 Units**
-[ RES2D ]()
+[ RES2D ](https://github.com/jcgomezz/Building_taxonomy/wiki/10-19-Units-%5BRES2D%5D)
  
 
 **20-49 Units**
-[ RES2E ]()
+[ RES2E ](https://github.com/jcgomezz/Building_taxonomy/wiki/20-49-Units-%5BRES2E%5D)
  
 
 **50+ Units**
-[ RES2F ]()
+[ RES2F ](https://github.com/jcgomezz/Building_taxonomy/wiki/50-Units-%5BRES2F%5D)
  
 
 **Temporary lodging**
-[ RES3 ]()
+[ RES3 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Temporary-lodging-%5BRES3%5D)
  
 
 **Institutional housing**
-[ RES4 ]()
+[ RES4 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Institutional-housing-%5BRES4%5D)
  
 
 **Mobile home**
-[ RES5 ]()
+[ RES5 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Mobile-home-%5BRES5%5D)
  
 
 **Informal housing**
