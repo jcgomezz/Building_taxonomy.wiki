@@ -1,0 +1,1 @@
+The building is used for agriculture, but it is not known what type of agricultural use.
