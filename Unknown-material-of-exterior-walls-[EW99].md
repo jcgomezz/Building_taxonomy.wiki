@@ -1,0 +1,1 @@
+The material covering the exterior walls is unknown. There is insufficient information available or it is not possible to determine the material from a visual survey.
