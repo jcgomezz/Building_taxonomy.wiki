@@ -1,0 +1,1 @@
+All office buildings, including banks, but excluding national and local government office buildings. For government buildings refer to GOV1 Government General Services.
