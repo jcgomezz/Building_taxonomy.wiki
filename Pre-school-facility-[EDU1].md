@@ -1,0 +1,1 @@
+Any pre-school educational centre. E.g. Child care centre, crèche.
