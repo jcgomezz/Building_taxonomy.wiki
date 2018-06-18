@@ -5,43 +5,43 @@ Detailed classification of the type of roof system. Note that roof covering mate
  
 
 **Vaulted masonry roof**
-[ RM1 ]()
+[ RM1 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Vaulted-masonry-roof-%5BRM1%5D)
  
 
 **Shallow-arched masonry roof**
-[ RM2 ]()
+[ RM2 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Shallow-arched-masonry-roof-%5BRM2%5D)
  
 
 **Composite masonry and concrete roof system**
-[ RM3 ]()
+[ RM3 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Composite-masonry-and-concrete-roof-system-%5BRM3%5D)
  
 
 **Earthen roof unknown**
-[ RE99 ]()
+[ RE99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Earthen-roof,-unknown-%5BRE99%5D)
  
 
 **Vaulted earthen roof**
-[ RE1 ]()
+[ RE1 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Vaulted-earthen-roofs-%5BRE1%5D)
  
 
 **Concrete roof, unknown**
-[ RC99 ]()
+[ RC99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Concrete-roof,-unknown-%5BRC99%5D)
  
 
 **Cast-in-place beamless reinforced concrete roof**
-[ RC1 ]()
+[ RC1 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Cast-in-place-beamless-reinforced-concrete-roof-%5BRC1%5D)
  
 
 **Cast-in-place beam-supported reinforced concrete roof**
-[ RC2 ]()
+[ RC2 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Cast-in-place-beam-supported-reinforced-concrete-roof-%5BRC2%5D)
  
 
 **Precast concrete roof with reinforced concrete topping**
-[ RC3 ]()
+[ RC3 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Precast-concrete-roof-with-reinforced-concrete-topping-%5BRC3%5D)
  
 
 **Precast concrete roof without reinforced concrete topping**
-[ RC4 ]()
+[ RC4 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Precast-concrete-roof-without-reinforced-concrete-topping-%5BRC4%5D)
  
 
 **Metal roof, unknown**
