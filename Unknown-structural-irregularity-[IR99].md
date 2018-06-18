@@ -1,0 +1,1 @@
+It is not known whether there are any structural irregularities, or what type of irregularities may exist. The building hasn’t been inspected sufficiently to determine this, or this information about the building is unavailable.
