@@ -1,0 +1,1 @@
+All medical facilities, including hospitals and clinics.
