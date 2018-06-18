@@ -6,7 +6,7 @@ This online Glossary explains around 400 terms contained in the GEM Building Tax
 Text description of each term is accompanied by illustrations (photos and/or drawings) where possible.
 
 
-**Glossary for GEM Taxonomy V 3.0**
+**Glossary for GEM Taxonomy V 2.0**
 
 1. Material of Lateral Load Resisting System [ MAT_TYPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-of-Lateral-Load-Resisting-System-%5B-MAT_TYPE-%5D)
 
