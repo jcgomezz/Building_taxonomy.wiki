@@ -1,0 +1,1 @@
+Apartments, condominiums, townhouses of 20-49 units. Residential units are structurally connected.
