@@ -8,6 +8,10 @@ Examples of soft storey configurations (A. Charleson, Seismic Design for Archite
 
 Soft storey in a reinforced concrete building, New Zealand (A. Charleson)
 
+![](https://taxonomy.openquake.org/images/sos_india_brzev_1_400x313.jpg)
+
+Soft storey in reinforced concrete buildings, India (S. Brzev)
+
 ![](https://taxonomy.openquake.org/images/sos_fema454_1_460x104.jpg)
 ![](https://taxonomy.openquake.org/images/sos_fema454_2_318x165.jpg)
 
