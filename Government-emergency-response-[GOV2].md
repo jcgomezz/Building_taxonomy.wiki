@@ -1,0 +1,1 @@
+Any local government or national government-owned building that has an essential post-disaster function. E.g. Police, fire station, emergency operations centre. For hospitals see COM5 Hospital / Medical clinic.
