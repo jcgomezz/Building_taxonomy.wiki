@@ -1,0 +1,1 @@
+A building or group of buildings where buses stop, for loading and unloading of passengers.
