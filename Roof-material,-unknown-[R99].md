@@ -1,0 +1,1 @@
+The material of the roof is unknown. It has not been inspected sufficiently to determine the material, or information is unavailable. In some cases the material of the structure of the roof will not be visible due to overlay of roofing materials and/or the presence of ceilings that may be a different material.
