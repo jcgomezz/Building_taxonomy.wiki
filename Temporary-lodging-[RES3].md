@@ -1,0 +1,1 @@
+Guest accommodation; including hotels, motels, guest lodges, cabins, and holiday accommodation.
