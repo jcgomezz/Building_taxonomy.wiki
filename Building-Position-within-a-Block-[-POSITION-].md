@@ -8,17 +8,17 @@ adjoining or adjacent ?
  
 
 **Detached building**
-[ BPD ]
+[ BPD ](https://github.com/jcgomezz/Building_taxonomy/wiki/Detached-building-%5BBPD%5D)
  
 
 **Adjoining building(s) on one side**
-[ BP1 ]
+[ BP1 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Adjoining-building(s)-on-one-side-%5BBP1%5D)
  
 
 **Adjoining building(s) on two sides**
-[ BP2 ]
+[ BP2 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Adjoining-buildings-on-two-sides-%5BBP2%5D)
  
 
 **Adjoining building(s) on three sides**
-[ BP3 ]
+[ BP3 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Adjoining-buildings-on-three-sides-%5BBP3%5D)
  
