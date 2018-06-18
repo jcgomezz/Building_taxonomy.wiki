@@ -1,0 +1,1 @@
+It is clear that the building is a multi-unit residential building, with structurally connected neighboring units or apartments stacked vertically, but the number of dwellings in the building is unknown.
