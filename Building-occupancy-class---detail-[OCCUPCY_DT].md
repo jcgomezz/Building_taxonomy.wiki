@@ -66,145 +66,145 @@ Detail on the ocuopancy type
  
 
 **Offices, professional/technical services**
-[ COM3 ]()
+[ COM3 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Offices,-professional-technical-services-%5BCOM3%5D)
  
 
 **Hospital/medical clinic**
-[ COM4 ]()
+[ COM4 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Hospital-medical-clinic-%5BCOM4%5D)
  
 
 **Entertainment**
-[ COM5 ]()
+[ COM5 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Entertainment-%5BCOM5%5D)
  
 
 **Public building**
-[ COM6 ]()
+[ COM6 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Public-building-%5BCOM6%5D)
  
 
 **Covered parking garage**
-[ COM7 ]()
+[ COM7 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Covered-parking-garage-%5BCOM7%5D)
  
 
 **Bus station**
-[ COM8 ]()
+[ COM8 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Bus-station-%5BCOM8%5D)
  
 
 **Railway station**
-[ COM9 ]()
+[ COM9 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Railway-station-%5BCOM9%5D)
 
 
 **Airport**
-[ COM10 ]()
+[ COM10 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Airport-%5BCOM10%5D)
  
 
 **Recreation and leisure**
-[ COM11 ]()
+[ COM11 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Recreation-and-leisure-%5BCOM11%5D)
  
 
 **Mixed, unknown type**
-[ MIX99 ]()
+[ MIX99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Mixed,-unknown-type-%5BMIX99%5D)
  
 
 **Mostly residential and commercial**
-[ MIX1 ]()
+[ MIX1 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Mostly-residential-and-commercial-%5BMIX1%5D)
  
 
 **Mostly commercial and residential**
-[ MIX2 ]()
+[ MIX2 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Mostly-commercial-and-residential-%5BMIX2%5D)
  
 
 **Mostly commercial and industrial**
-[ MIX3 ]()
+[ MIX3 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Mostly-commercial-and-industrial-%5BMIX3%5D)
  
 
 **Mostly residential and industrial**
-[ MIX4 ]()
+[ MIX4 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Mostly-residential-and-industrial-%5BMIX4%5D)
  
 
 **Mostly industrial and commercial**
-[ MIX5 ]()
+[ MIX5 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Mostly-industrial-and-commercial-%5BMIX5%5D)
  
 
 **Mostly industrial and residential**
-[ MIX6 ]()
+[ MIX6 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Mostly-industrial-and-residential-%5BMIX6%5D)
  
 
 **Industrial, unknown type**
-[ IND99 ]()
+[ IND99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Industrial,-unknown-type-%5BIND99%5D)
  
 
 **Heavy industrial**
-[ IND1 ]()
+[ IND1 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Heavy-Industrial-%5BIND1%5D)
  
 
 **Light industrial**
-[ IND2 ]()
+[ IND2 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Light-industrial-%5BIND2%5D)
  
 
 **Agriculture, unknown type**
-[ AGR99 ]()
+[ AGR99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Agriculture,-unknown-type-%5BAGR99%5D)
  
 
 **Produce storage**
-[ AGR1 ]()
+[ AGR1 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Produce-storage-%5BAGR1%5D)
  
 
 **Animal shelter**
-[ AGR2 ]()
+[ AGR2 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Animal-shelter-%5BAGR2%5D)
  
 
 **Agricultural processing**
-[ AGR3 ]()
+[ AGR3 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Agricultural-processing-%5BAGR3%5D)
  
 
 **Assembly, unknown type**
-[ ASS99 ]()
+[ ASS99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Assembly,-unknown-type-%5BASS99%5D)
  
 
 **Religious gathering**
-[ ASS1 ]()
+[ ASS1 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Religious-gathering-%5BASS1%5D)
  
 
 **Arena**
-[ ASS2 ]()
+[ ASS2 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Arena-%5BASS2%5D)
  
 
 **Cinema or concert hall**
-[ ASS3 ]()
+[ ASS3 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Cinema-or-concert-hall-%5BASS3%5D)
  
 
 **Other gatherings**
-[ ASS4 ]()
+[ ASS4 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Other-gatherings-%5BASS4%5D)
  
 
 **Government, unknown type**
-[ GOV99 ]()
+[ GOV99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Government,-unknown-type-%5BGOV99%5D)
  
 
 **Government, general services**
-[ GOV1 ]()
+[ GOV1 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Government-general-services-%5BGOV1%5D)
  
 
 **Government, emergency response**
-[ GOV2 ]()
+[ GOV2 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Government-emergency-response-%5BGOV2%5D)
  
 
 **Education, unknown type**
-[ EDU99 ]()
+[ EDU99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Education,-unknown-type-%5BEDU99%5D)
  
 
 **Pre-school facility**
-[ EDU1 ]()
+[ EDU1 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Pre-school-facility-%5BEDU1%5D)
  
 
 **School**
-[ EDU2 ]()
+[ EDU2 ](https://github.com/jcgomezz/Building_taxonomy/wiki/School-%5BEDU2%5D)
  
 
 **College/university, offices and/or classrooms**
-[ EDU3 ]()
+[ EDU3 ](https://github.com/jcgomezz/Building_taxonomy/wiki/College-university,-offices-and-or-classrooms-%5BEDU3%5D)
  
 
 **College/university, research facilities and/or labs**
-[ EDU4 ]()
+[ EDU4 ](https://github.com/jcgomezz/Building_taxonomy/wiki/College-university,-research-facilities-and-or-labs-%5BEDU4%5D)
  
