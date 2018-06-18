@@ -4,25 +4,25 @@ This attribute defines the following two aspects of connections from the roof to
 [ source: online GEM taxonomy glossary ]
 
 **Roof-wall diaphragm connection unknown**
- [ RWC99 ]()
+ [ RWC99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-wall-diaphragm-connection-unknown-%5BRWC99%5D)
  
 
 **Roof-wall diaphragm connection not provided**
-[ RWCN ]()
+[ RWCN ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-wall-diaphragm-connection-not-provided-%5BRWCN%5D)
  
 
 **Roof-wall diaphragm connection present**
-[ RWCP ]()
+[ RWCP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-wall-diaphragm-connection-present-%5BRWCP%5D)
  
 
 **Roof tie-down unknown**
-[ RTD99 ]()
+[ RTD99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-tie-down-unknown-%5BRTD99%5D)
  
 
 **Roof tie-down not provided**
-[ RTDN ]()
+[ RTDN ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-tie-down-not-provided-%5BRTDN%5D)
  
 
 **Roof tie-down present**
-[ RTDP ]()
+[ RTDP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-tie-down-present-%5BRTDP%5D)
  
