@@ -1,0 +1,1 @@
+The roof structure is constructed of masonry.
