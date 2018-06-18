@@ -1,0 +1,1 @@
+At least one structural irregularity (plan and/or vertical) listed in the table is present. A primary (plan or vertical) Irregularity is considered to increase the seismic vulnerability of the building more than the Secondary Irregularity.
