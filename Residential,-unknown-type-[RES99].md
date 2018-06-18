@@ -1,0 +1,1 @@
+It is clear that the building is a residential building, but the format of the dwellings and number of dwellings in the building is unknown.
