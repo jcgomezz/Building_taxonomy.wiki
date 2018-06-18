@@ -1,0 +1,1 @@
+The building footprint is approximately triangular in shape, or a tapered wedge shape, and it has an open internal courtyard (Δ).
