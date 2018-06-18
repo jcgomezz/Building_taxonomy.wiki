@@ -1,0 +1,1 @@
+It is clear that the building is an industrial building, but the exact type of industrial use is unknown.
