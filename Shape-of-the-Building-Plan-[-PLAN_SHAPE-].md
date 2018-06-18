@@ -4,81 +4,81 @@ Where the building changes in plan cross-section (such as in the case of tower a
 [ source: online GEM taxonomy glossary ]
 
 **Unknown plan shape**
-[ PLF99 ]()
+[ PLF99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Unknown-plan-shape-%5BPLF99%5D)
  
 
 **Square, solid**
-[ PLFSQ ]()
+[ PLFSQ ](https://github.com/jcgomezz/Building_taxonomy/wiki/Square,-solid-%5BPLFSQ%5D)
  
 
 **Square, with an opening in plan**
-[ PLFSQO ]()
+[ PLFSQO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Square,-with-an-opening-in-plan-%5BPLFSQO%5D)
  
 
 **Rectangular, solid**
-[ PLFR ]()
+[ PLFR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Rectangular,-solid-%5BPLFR%5D)
  
 
 **Rectangular, with an opening in plan**
-[ PLFRO ]()
+[ PLFRO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Rectangular,-with-an-opening-in-plan-%5BPLFRO%5D)
  
 
 **L-shape**
-[ PLFL ]()
+[ PLFL ](https://github.com/jcgomezz/Building_taxonomy/wiki/L-shape-%5BPLFL%5D)
  
 
 **Curved, solid (e.g. circular, elliptical, ovoid)**
-[ PLFC ]()
+[ PLFC ](https://github.com/jcgomezz/Building_taxonomy/wiki/Curved,-solid-%5BPLFC%5D)
  
 
 **Curved, with an opening in plan**
-[ PLFCO ]()
+[ PLFCO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Curved,-with-an-opening-in-plan-%5BPLFCO%5D)
  
 
 **Triangular, solid**
-[ PLFD ]()
+[ PLFD ](https://github.com/jcgomezz/Building_taxonomy/wiki/Triangular,-solid-%5BPLFD%5D)
  
 
 **Triangular, with an opening in plan**
-[ PLFDO ]()
+[ PLFDO ]https://github.com/jcgomezz/Building_taxonomy/wiki/Triangular,-with-an-opening-in-plan-%5BPLFDO%5D()
  
 
 **Polygonal, solid (e.g. trapezoid, pentagon, hexagon)**
-[ PLFP ]()
+[ PLFP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Polygonal,-solid-(e.g.-trapezoid,-pentagon,-hexagon)-%5BPLFP%5D)
  
 
 **Polygonal, with an opening in plan**
-[ PLFPO ]()
+[ PLFPO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Polygonal,-with-an-opening-in-plan-%5BPLFPO%5D)
  
 
 **E-shape**
-[ PLFE ]()
+[ PLFE ](https://github.com/jcgomezz/Building_taxonomy/wiki/E-shape-%5BPLFE%5D)
  
 
 **H-shape**
-[ PLFH ]()
+[ PLFH ](https://github.com/jcgomezz/Building_taxonomy/wiki/H-shape-%5BPLFH%5D)
  
 
 **S-shape**
-[ PLFS ]()
+[ PLFS ](https://github.com/jcgomezz/Building_taxonomy/wiki/S-shape-%5BPLFS%5D)
  
 
 **T-shape**
-[ PLFT ]()
+[ PLFT ](https://github.com/jcgomezz/Building_taxonomy/wiki/T-shape-%5BPLFT%5D)
  
 
 **U- or C-shape**
-[ PLFU ]()
+[ PLFU ](https://github.com/jcgomezz/Building_taxonomy/wiki/U--or-C-shape-%5BPLFU%5D)
  
 
 **X-shape**
-[ PLFX ]()
+[ PLFX ](https://github.com/jcgomezz/Building_taxonomy/wiki/X-shape-%5BPLFX%5D)
  
 
 **Y-shape**
-[ PLFY ]()
+[ PLFY ](https://github.com/jcgomezz/Building_taxonomy/wiki/Y-shape-%5BPLFY%5D)
  
 
 **Irregular plan shape**
-[ PLFI ]()
+[ PLFI ](https://github.com/jcgomezz/Building_taxonomy/wiki/Irregular-plan-shape-%5BPLFI%5D)
  
