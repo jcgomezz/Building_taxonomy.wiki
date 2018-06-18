@@ -1,0 +1,1 @@
+All retail uses, including retail shops, supermarkets, shopping malls.
