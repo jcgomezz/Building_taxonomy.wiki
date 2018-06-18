@@ -1,7 +1,7 @@
 Detailed classification of the type of roof system. Note that roof covering material is a separate attribute and is classified as 'roof covering'.
 
 **Masonry roof, unknown**
-[ RM99 ]()
+[ RM99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Masonry-roof,-unknown-%5BRM99%5D)
  
 
 **Vaulted masonry roof**
