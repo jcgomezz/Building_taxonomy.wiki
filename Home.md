@@ -1,4 +1,4 @@
-## Welcome to the Building_taxonomy wiki!
+## Welcome to the GEM V.2.0 Building_taxonomy wiki!
 
 Authors: Luke Allen, Andrew Charleson, Svetlana Brzev, and Charles Scawthorn
 
