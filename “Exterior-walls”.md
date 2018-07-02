@@ -13,6 +13,9 @@ WON: No openings
 **Window protection**
 
 Wp99: Protection unknown
+
 PNO: Windows not protected
+
 PRW: Weak window protection
+
 PRS: Strong window protection
