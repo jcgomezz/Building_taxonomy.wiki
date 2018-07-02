@@ -49,3 +49,10 @@ Text description of each term is accompanied by illustrations (photos and/or dra
 20. Roof covering [ ROOFCOVMAT ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-covering-%5B-ROOFCOVMAT-%5D)
 
 21. Roof connections [ ROOF_CONN ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-connections-%5B-ROOF_CONN-%5D)
+
+
+**Multi-hazard taxonomy attributes incorpored into the GEM Taxonomy V 3.0**
+
+1. “Exterior walls” - openings [ EXT-WALLS ](https://github.com/jcgomezz/Building_taxonomy/wiki/%E2%80%9CExterior-walls%E2%80%9D)
+
+2. Ground floor hydrodynamics
