@@ -1,4 +1,5 @@
 **Openings**
+
 Op99: Openings unknown
 WOL: Large openings (i.e. more than 75% of the wall height is occupied by windows and/or
 doors)
@@ -9,6 +10,7 @@ and/or doors)
 WOS: Small openings (i.e. less than 20% of the wall height is occupied by windows and/or doors) 
 
 WON: No openings
+
 
 **Window protection**
 
