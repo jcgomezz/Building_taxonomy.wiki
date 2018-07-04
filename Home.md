@@ -12,9 +12,9 @@ Text description of each term is accompanied by illustrations (photos and/or dra
 
 *2. Material of Lateral Load Resisting System* [ MAT_TYPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-of-Lateral-Load-Resisting-System-%5B-MAT_TYPE-%5D)
 
-  2.1.*Material Technology* [ MAT_TECH ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-Technology-%5B-MAT_TECH-%5D)
+2.1. Material Technology [ MAT_TECH ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-Technology-%5B-MAT_TECH-%5D)
 
-    2.1.1. *Material Properties* [ MAT_PROP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-Properties-%5B-MAT_PROP-%5D)
+2.1.1. *Material Properties* [ MAT_PROP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-Properties-%5B-MAT_PROP-%5D)
 
 *3. Lateral-Load Resisting System* [LLRS](https://github.com/jcgomezz/Building_taxonomy/wiki/Type-of-Lateral-Load-Resisting-System-%5B-LLRS-%5D)
 
@@ -24,72 +24,61 @@ Text description of each term is accompanied by illustrations (photos and/or dra
 
 3.3. Columns- Wall density
 
-4. *Height*
+*4. Height*
 
-5. *Date of construction or retrofit*
+*5. Date of construction or retrofit*
 
-6. Occupancy [ OCCUPCY ](https://github.com/jcgomezz/Building_taxonomy/wiki/Occupancy-%5B-OCCUPCY-%5D)
+*6. Occupancy* [ OCCUPCY ](https://github.com/jcgomezz/Building_taxonomy/wiki/Occupancy-%5B-OCCUPCY-%5D)
 
 6.1. Building occupancy class - detail [ OCCUPCY_DT ](https://github.com/jcgomezz/Building_taxonomy/wiki/Building-occupancy-class---detail-%5BOCCUPCY_DT%5D)
 
-7. *Shape of the Building Plan* [ PLAN_SHAPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Shape-of-the-Building-Plan-%5B-PLAN_SHAPE-%5D)
+*7. Shape of the Building Plan* [ PLAN_SHAPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Shape-of-the-Building-Plan-%5B-PLAN_SHAPE-%5D)
 
 7.1. Building Position within a Block [ POSITION ](https://github.com/jcgomezz/Building_taxonomy/wiki/Building-Position-within-a-Block-%5B-POSITION-%5D)
 
-7. *Regular or irregular [ STR_IRREG ](https://github.com/jcgomezz/Building_taxonomy/wiki/Regular-or-irregular-%5B-STR_IRREG-%5D)
-
-8. *Structural Irregularity*
+8. *Structural Irregularity* [ STR_IRREG ](https://github.com/jcgomezz/Building_taxonomy/wiki/Regular-or-irregular-%5B-STR_IRREG-%5D)
 
 8.1. Plan Irregularity [ STR_HIR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Plan-Irregularity-%5B-STR_HIR-%5D)
-(Can be primary or secondary)
+*(Can be primary or secondary)*
 
 8.2. Vertical Irregularity [ STR_VEIR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Vertical-Irregularity-%5B-STR_VEIR-%5D)
-(Can be primary or secondary)
+*(Can be primary or secondary)*
 
-9. *Ground floor hydrodynamics*
+9. *Ground floor hydrodynamics* [GFHIDRO](https://github.com/jcgomezz/Building_taxonomy/wiki/Ground-floor-hydrodynamics)
 
-9.1. Open ground floor [GFO]
+10. *Non-Estructural Exterior Walls* 
 
-9.2. Ground floor with at least 50% openings [GFH]
+10.1 Openening Material [ NONSTRCEXW ](https://github.com/jcgomezz/Building_taxonomy/wiki/Exterior-Walls-%5B-NONSTRCEXW-%5D)
 
-9.3 Not open, with many windows [GFM]
+10.2 Window protection [WINPROT](https://github.com/jcgomezz/Building_taxonomy/wiki/Window-protection)
 
-10. *Exterior Walls* [ NONSTRCEXW ](https://github.com/jcgomezz/Building_taxonomy/wiki/Exterior-Walls-%5B-NONSTRCEXW-%5D)
+11. Roof shape [ ROOF_SHAPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-shape-%5B-ROOF_SHAPE-%5D)
 
-10.1 Openenings [OPEN]
+11.1. *Roof covering material* [ ROOFCOVMAT ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-covering-%5B-ROOFCOVMAT-%5D)
 
-10.2 Window protection [WINPROT]
+11.2. Roof system material [ ROOFSYSMAT ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-system-material-%5B-ROOFSYSMAT-%5D)
 
-Windows not protected [PNO]
-Weak window protection [PRW]
-Strong window protection [PRS]
+11.2.1 Roof system type [ ROOFSYSTYP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-system-type-%5B-ROOFSYSTYP-%5D)
 
-
-
-
+11.3. Roof connections [ ROOF_CONN ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-connections-%5B-ROOF_CONN-%5D)
 
 12. Floor System Material [ FLOOR_MAT ](https://github.com/jcgomezz/Building_taxonomy/wiki/Floor-System-Material-%5B-FLOOR_MAT-%5D)
 
-7. Floor system type [ FLOOR_TYPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Floor-system-type-%5B-FLOOR_TYPE-%5D)
+12.1. Floor system type [ FLOOR_TYPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Floor-system-type-%5B-FLOOR_TYPE-%5D)
 
-8. Floor Connection [ FLOOR_CONN ](https://github.com/jcgomezz/Building_taxonomy/wiki/Floor-Connection-%5B-FLOOR_CONN-%5D)
+12.1.1. *Floor Connection* [ FLOOR_CONN ](https://github.com/jcgomezz/Building_taxonomy/wiki/Floor-Connection-%5B-FLOOR_CONN-%5D)
 
+13. Foundation [FOUND](https://github.com/jcgomezz/Building_taxonomy/wiki/Foundation-System)
 
-
-
-
-
+14. Fire protection [ FIRE_PROT](https://github.com/jcgomezz/Building_taxonomy/wiki/Fire-protection)
 
 
-17. Roof shape [ ROOF_SHAPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-shape-%5B-ROOF_SHAPE-%5D)
 
-18. Roof system type [ ROOFSYSTYP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-system-type-%5B-ROOFSYSTYP-%5D)
 
-19. Roof system material [ ROOFSYSMAT ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-system-material-%5B-ROOFSYSMAT-%5D)
 
-20. Roof covering [ ROOFCOVMAT ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-covering-%5B-ROOFCOVMAT-%5D)
 
-21. Roof connections [ ROOF_CONN ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-connections-%5B-ROOF_CONN-%5D)
+
+
 
 
 **Multi-hazard taxonomy attributes incorpored into the GEM Taxonomy V 3.0**
