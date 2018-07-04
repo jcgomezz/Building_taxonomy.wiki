@@ -6,7 +6,8 @@ This online Glossary explains around 400 terms contained in the GEM Building Tax
 Text description of each term is accompanied by illustrations (photos and/or drawings) where possible.
 
 
-**Glossary for GEM Taxonomy V 2.0**
+
+**Extended GEM Building_taxonomy for Multi-risk assessment**
 
 *1. Direction*
 
@@ -81,7 +82,5 @@ Text description of each term is accompanied by illustrations (photos and/or dra
 
 
 
-**Multi-hazard taxonomy attributes incorpored into the GEM Taxonomy V 3.0**
 
-1. “Exterior walls” - openings [ EXT-WALLS ](https://github.com/jcgomezz/Building_taxonomy/wiki/%E2%80%9CExterior-walls%E2%80%9D)
 
