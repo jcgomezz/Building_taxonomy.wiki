@@ -1,0 +1,5 @@
+- [--] Code provisions unknown
+- [CDN] No-code or not designed for lateral loads
+- [CDL] Low code
+- [CDM] Moderate code
+- [CDH] High code
