@@ -2,11 +2,9 @@
 
 This initiative was mainly based on: 
 
--GEM Building Taxonomy Version 2.0 (Authors: Luke Allen, Andrew Charleson, Svetlana Brzev, and Charles Scawthorn) *Brzev S., C. Scawthorn, A.W. Charleson, L. Allen, M. Greene, K. Jaiswal, and V. Silva (2013), GEM Building
-Taxonomy Version 2.0, GEM Technical Report 2013-02 V1.0.0, 188 pp., GEM Foundation, Pavia, Italy, doi:
-10.13117/GEM.EXP-MOD.TR2013.02.*
+-GEM Building Taxonomy Version 2.0 Brzev S., C. Scawthorn, A.W. Charleson, L. Allen, M. Greene, K. Jaiswal, and V. Silva (2013), GEM Building Taxonomy Version 2.0, GEM Technical Report 2013-02 V1.0.0, 188 pp., GEM Foundation, Pavia, Italy, doi:10.13117/GEM.EXP-MOD.TR2013.02.
 
--GED4ALL Global Exposure Database for Multi-Hazard Risk Analysis D2 - Multi-hazard Exposure Taxonomy (Authors: Vitor Silva, Catalina Yepes-Estrada, Jamal Dabbeek, Louis Martins, Svetlana Brezv) The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiavite "Global Exposure Database for Multi-Hazard Risk Analysis" as part of the Challenge Funds supported by the Department for International Development of the United Kingdom.
+-GED4ALL Global Exposure Database for Multi-Hazard Risk Analysis D2 Multi-hazard Exposure Taxonomy. The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiavite "Global Exposure Database for Multi-Hazard Risk Analysis" as part of the Challenge Funds supported by the Department for International Development of the United Kingdom.
 
 - Independent Research published on Journal Papers
 - GFZ- RIESGOS project team work.
