@@ -1,0 +1,1 @@
+The type of foundation system is unknown. There is insufficient information available or it is not possible to determine the foundation type from a survey.
