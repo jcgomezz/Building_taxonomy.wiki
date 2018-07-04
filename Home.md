@@ -12,7 +12,7 @@ GEM Foundation, Pavia, Italy.
 The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiavite "Global Exposure Database for Multi-Hazard Risk Analysis" as part of the Challenge Funds supported by the Department for International Development of the United Kingdom.
 
 - Independent Research published on Journal Papers
-- GFZ- RIESGOS project team work.
+- GFZ- RIESGOS project working teams
 
 
 **Extended GEM Building_taxonomy for Multi-risk assessment**
