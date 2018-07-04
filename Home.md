@@ -36,7 +36,7 @@ Text description of each term is accompanied by illustrations (photos and/or dra
 
 7.1. Building Position within a Block [ POSITION ](https://github.com/jcgomezz/Building_taxonomy/wiki/Building-Position-within-a-Block-%5B-POSITION-%5D)
 
-8. *Structural Irregularity* [ STR_IRREG ](https://github.com/jcgomezz/Building_taxonomy/wiki/Regular-or-irregular-%5B-STR_IRREG-%5D)
+*8. Structural Irregularity* [ STR_IRREG ](https://github.com/jcgomezz/Building_taxonomy/wiki/Regular-or-irregular-%5B-STR_IRREG-%5D)
 
 8.1. Plan Irregularity [ STR_HIR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Plan-Irregularity-%5B-STR_HIR-%5D)
 *(Can be primary or secondary)*
@@ -44,15 +44,15 @@ Text description of each term is accompanied by illustrations (photos and/or dra
 8.2. Vertical Irregularity [ STR_VEIR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Vertical-Irregularity-%5B-STR_VEIR-%5D)
 *(Can be primary or secondary)*
 
-9. *Ground floor hydrodynamics* [GFHIDRO](https://github.com/jcgomezz/Building_taxonomy/wiki/Ground-floor-hydrodynamics)
+*9. Ground floor hydrodynamics* [GFHIDRO](https://github.com/jcgomezz/Building_taxonomy/wiki/Ground-floor-hydrodynamics)
 
-10. *Non-Estructural Exterior Walls* 
+*10. Non-Estructural Exterior Walls* 
 
 10.1 Openening Material [ NONSTRCEXW ](https://github.com/jcgomezz/Building_taxonomy/wiki/Exterior-Walls-%5B-NONSTRCEXW-%5D)
 
 10.2 Window protection [WINPROT](https://github.com/jcgomezz/Building_taxonomy/wiki/Window-protection)
 
-11. Roof shape [ ROOF_SHAPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-shape-%5B-ROOF_SHAPE-%5D)
+*11. Roof shape* [ ROOF_SHAPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-shape-%5B-ROOF_SHAPE-%5D)
 
 11.1. *Roof covering material* [ ROOFCOVMAT ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-covering-%5B-ROOFCOVMAT-%5D)
 
@@ -62,15 +62,15 @@ Text description of each term is accompanied by illustrations (photos and/or dra
 
 11.3. Roof connections [ ROOF_CONN ](https://github.com/jcgomezz/Building_taxonomy/wiki/Roof-connections-%5B-ROOF_CONN-%5D)
 
-12. Floor System Material [ FLOOR_MAT ](https://github.com/jcgomezz/Building_taxonomy/wiki/Floor-System-Material-%5B-FLOOR_MAT-%5D)
+*12. Floor System Material* [ FLOOR_MAT ](https://github.com/jcgomezz/Building_taxonomy/wiki/Floor-System-Material-%5B-FLOOR_MAT-%5D)
 
 12.1. Floor system type [ FLOOR_TYPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Floor-system-type-%5B-FLOOR_TYPE-%5D)
 
 12.1.1. *Floor Connection* [ FLOOR_CONN ](https://github.com/jcgomezz/Building_taxonomy/wiki/Floor-Connection-%5B-FLOOR_CONN-%5D)
 
-13. Foundation [FOUND](https://github.com/jcgomezz/Building_taxonomy/wiki/Foundation-System)
+*13. Foundation* [FOUND](https://github.com/jcgomezz/Building_taxonomy/wiki/Foundation-System)
 
-14. Fire protection [ FIRE_PROT](https://github.com/jcgomezz/Building_taxonomy/wiki/Fire-protection)
+*14. Fire protection* [ FIRE_PROT](https://github.com/jcgomezz/Building_taxonomy/wiki/Fire-protection)
 
 
 
