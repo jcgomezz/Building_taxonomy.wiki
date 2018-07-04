@@ -12,6 +12,12 @@ According to the conventional seismic design approach, buildings are designed fo
 **Ductile**
 [ DUC ](https://github.com/jcgomezz/Building_taxonomy/wiki/Ductile-%5BDUC%5D)
  
+On the version GED4ALL, Multi-hazard Exposure Taxonomy, this categorie is subdivided into:
+- [DUL] Low ductility
+- [DBD] Equipped with base isolation and/or energy dissipation devices
+- [DUM] Moderate ductility
+- [DUH] High Ductility
+
 
 **Non-ductile**
 [ DNO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Non-ductile-%5BDNO%5D)
