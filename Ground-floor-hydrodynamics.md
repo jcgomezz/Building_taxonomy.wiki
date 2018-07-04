@@ -1,13 +1,12 @@
-GF99 Ground floor hydrodynamics unknown
+9.1 Ground floor hydrodynamics unknown [GF99]
 
-GFO* Open ground floor
+9.2. Open ground floor [GFO]
 
-GFH* Ground floor with at least 50% openings
+9.3. Ground floor with at least 50% openings [GFH]
 
-GFM* Not open, with many windows
-
-GFN* Not open, with few or no windows
+9.4 Not open, with many windows [GFM]
 
 
-* The openings are related to the building façade that is perpendicular to the most likely flow direction to the flow
+
+The openings are related to the building façade that is perpendicular to the most likely flow direction to the flow
 source.
