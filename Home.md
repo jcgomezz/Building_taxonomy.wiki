@@ -25,13 +25,15 @@ The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiavite 
 
 2.1.1. *Material Properties* [ MAT_PROP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-Properties-%5B-MAT_PROP-%5D)
 
-*3. Lateral-Load Resisting System* [LLRS](https://github.com/jcgomezz/Building_taxonomy/wiki/Type-of-Lateral-Load-Resisting-System-%5B-LLRS-%5D)
+*3. Lateral-Load Resisting System* [LLRS](
 
-3.1. System Ductility [ LLRS_DUCT ](https://github.com/jcgomezz/Building_taxonomy/wiki/System-Ductility-%5B-LLRS_DUCT-%5D)
+3.1 Type of lateral load-resisting system [LLRS_Type](https://github.com/jcgomezz/Building_taxonomy/wiki/Type-of-Lateral-Load-Resisting-System-%5B-LLRS-%5D)
 
-3.2. Seismic Code level
+3.2. System Ductility [ LLRS_DUCT ](https://github.com/jcgomezz/Building_taxonomy/wiki/System-Ductility-%5B-LLRS_DUCT-%5D)
 
-3.3. Columns- Wall density
+3.3. Seismic Code level
+
+3.4. Columns- Wall density
 
 *4. Height* [HEIGHT](https://github.com/jcgomezz/Building_taxonomy/wiki/Height)
 
