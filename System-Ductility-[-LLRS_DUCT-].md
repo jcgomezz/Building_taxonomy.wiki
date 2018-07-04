@@ -8,6 +8,9 @@ According to the conventional seismic design approach, buildings are designed fo
 **Ductility unknown**
 [ DU99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Ductility-unknown-%5BDU99%5D)
  
+On the version GED4ALL, Multi-hazard Exposure Taxonomy, this categorie has been renamed:
+- Non-controlled ductility or non-ductile
+
 
 **Ductile**
 [ DUC ](https://github.com/jcgomezz/Building_taxonomy/wiki/Ductile-%5BDUC%5D)
