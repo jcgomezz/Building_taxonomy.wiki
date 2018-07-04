@@ -25,9 +25,9 @@ The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiavite 
 
 2.1.1. *Material Properties* [ MAT_PROP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-Properties-%5B-MAT_PROP-%5D)
 
-*3. Lateral-Load Resisting System* [LLRS](
+*3. Lateral-Load Resisting System* [LLRS](https://github.com/jcgomezz/Building_taxonomy/wiki/Lateral-load-resisting-system-%5BLLRS%5D)
 
-3.1 Type of lateral load-resisting system [LLRS_Type](https://github.com/jcgomezz/Building_taxonomy/wiki/Type-of-Lateral-Load-Resisting-System-%5B-LLRS-%5D)
+3.1 Type of lateral load-resisting system [LLRS_Type](https://github.com/jcgomezz/Building_taxonomy/wiki/Type-of-Lateral-Load-Resisting-System-%5BLLRS_type%5D)
 
 3.2. System Ductility [ LLRS_DUCT ](https://github.com/jcgomezz/Building_taxonomy/wiki/System-Ductility-%5B-LLRS_DUCT-%5D)
 
