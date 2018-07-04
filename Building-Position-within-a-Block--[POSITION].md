@@ -25,10 +25,10 @@ The position of a building in relation to other neighbouring buildings, in terms
 
 The adjacency to other buildings has been also another parameter that has been included in  the building properties that are related to a building's propensity to experiece damage from the inundation. Since When more sides are exposed to open space, building is more susceptible to floodwaters momentum [Diakakis, (2017), Blanco-Vogt & Schanze (2014)]. The latter authors have defined the following categories, which are consistent with the GEM Building Taxonomoy V2.0 previously listed.
 
--All sides exposed to open space
+- All sides exposed to open space
 
--All least three sides exposed to open space
+- All least three sides exposed to open space
 
--Two sides exposed to open space
+- Two sides exposed to open space
 
--One side exposed to open space. 
+- One side exposed to open space. 
