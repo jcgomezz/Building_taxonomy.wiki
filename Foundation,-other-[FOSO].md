@@ -1,0 +1,1 @@
+The type of foundation system is known, but none of the foundation system types in this table adequately describe it.
