@@ -33,9 +33,9 @@ The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiavite 
 
 3.3. Columns- Wall density
 
-*4. Height*
+*4. Height* [HEIGHT](https://github.com/jcgomezz/Building_taxonomy/wiki/Height)
 
-*5. Date of construction or retrofit*
+*5. Date of construction or retrofit* [DATE](https://github.com/jcgomezz/Building_taxonomy/wiki/Date)
 
 *6. Occupancy* [ OCCUPCY ](https://github.com/jcgomezz/Building_taxonomy/wiki/Occupancy-%5B-OCCUPCY-%5D)
 
