@@ -8,7 +8,7 @@ Text description of each term is accompanied by illustrations (photos and/or dra
 
 **Glossary for GEM Taxonomy V 2.0**
 
-1. Direction
+*1. Direction*
 
 2. *Material of Lateral Load Resisting System* [ MAT_TYPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-of-Lateral-Load-Resisting-System-%5B-MAT_TYPE-%5D)
 
