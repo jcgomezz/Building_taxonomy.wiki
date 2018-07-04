@@ -1,11 +1,13 @@
 Date of construction can be taken from when the building was completed. If the building consists of structures that vary in age, the earliest date should be used. If the structure of the building has been upgraded (retrofitted) in a manner that improves its seismic performance, the date of the retrofit instead of the date of construction should be entered.
 
-Physical condition unknown  [YM99]
+Physical condition/maintenance.
 
-Poor physical condition or maintenance [YMP]
+- Physical condition unknown  [YM99]
 
-Low physical condition or maintenance [YML]
+- Poor physical condition or maintenance [YMP]
 
-Medium physical condition or maintenance [YMM]
+- Low physical condition or maintenance [YML]
 
-High physical condition or maintenance [YMH]
+- Medium physical condition or maintenance [YMM]
+
+- High physical condition or maintenance [YMH]
