@@ -1,15 +1,22 @@
-## Welcome to the wiki for Extended GEM Building_taxonomy for Multi-risk assessment
+## Welcome to the wiki of the preliminary version for Multi-hazard building exposure taxonomy
 
-Authors of the Version 2.0: Luke Allen, Andrew Charleson, Svetlana Brzev, and Charles Scawthorn
+This initiative was mainly based on: 
 
-This online Glossary explains around 400 terms contained in the GEM Building Taxonomy v 2.0 and nearly 700 images.
-Text description of each term is accompanied by illustrations (photos and/or drawings) where possible.
+-GEM Building Taxonomy Version 2.0 (Authors: Luke Allen, Andrew Charleson, Svetlana Brzev, and Charles Scawthorn)
+*Brzev S., C. Scawthorn, A.W. Charleson, L. Allen, M. Greene, K. Jaiswal, and V. Silva (2013), GEM Building
+Taxonomy Version 2.0, GEM Technical Report 2013-02 V1.0.0, 188 pp., GEM Foundation, Pavia, Italy, doi:
+10.13117/GEM.EXP-MOD.TR2013.02.*
 
-![](file:///C:/CAMILO/0.PhD/Literature/GEM_Multi_Risk_Silva_Draft/Scheme_Multi_hazard_GEM_v3.png)
+-GED4ALL Global Exposure Database for Multi-Hazard Risk Analysis D2 - Multi-hazard Exposure Taxonomy (Authors: Vitor Silva, Catalina Yepes-Estrada, Jamal Dabbeek, Louis Martins, Svetlana Brezv)
+The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiavite "Global Exposure Database for Multi-Hazard Risk Analysis" as part of the Challenge Funds supported by the Department for International Development of the United Kingdom.
+
+- Independent Research published on Journal Papers
+- GFZ- RIESGOS project team work.
+
 
 **Extended GEM Building_taxonomy for Multi-risk assessment**
 
-*1. Direction*
+*1. Direction*[DIRECTION](https://github.com/jcgomezz/Building_taxonomy/wiki/Direction)
 
 *2. Material of Lateral Load Resisting System* [ MAT_TYPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-of-Lateral-Load-Resisting-System-%5B-MAT_TYPE-%5D)
 
