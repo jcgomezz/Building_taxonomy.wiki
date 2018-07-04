@@ -1,10 +1,10 @@
-9.1 Ground floor hydrodynamics unknown [GF99]
+9.1 Ground floor hydrodynamics unknown [GF99]()
 
-9.2. Open ground floor [GFO]
+9.2. Open ground floor [GFO]()
 
-9.3. Ground floor with at least 50% openings [GFH]
+9.3. Ground floor with at least 50% openings [GFH]()
 
-9.4 Not open, with many windows [GFM]
+9.4 Not open, with many windows [GFM]()
 
 
 
