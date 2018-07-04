@@ -14,9 +14,9 @@ Text description of each term is accompanied by illustrations (photos and/or dra
 
 2.1. Material Technology [ MAT_TECH ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-Technology-%5B-MAT_TECH-%5D)
 
-2.1.1. Material Properties [ MAT_PROP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-Properties-%5B-MAT_PROP-%5D)
+2.1.1. *Material Properties* [ MAT_PROP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-Properties-%5B-MAT_PROP-%5D)
 
-3. *Lateral-Load Resisting System* [LLRS](https://github.com/jcgomezz/Building_taxonomy/wiki/Type-of-Lateral-Load-Resisting-System-%5B-LLRS-%5D)
+*3. Lateral-Load Resisting System* [LLRS](https://github.com/jcgomezz/Building_taxonomy/wiki/Type-of-Lateral-Load-Resisting-System-%5B-LLRS-%5D)
 
 3.1. System Ductility [ LLRS_DUCT ](https://github.com/jcgomezz/Building_taxonomy/wiki/System-Ductility-%5B-LLRS_DUCT-%5D)
 
