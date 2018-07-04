@@ -5,7 +5,7 @@ Authors of the Version 2.0: Luke Allen, Andrew Charleson, Svetlana Brzev, and Ch
 This online Glossary explains around 400 terms contained in the GEM Building Taxonomy v 2.0 and nearly 700 images.
 Text description of each term is accompanied by illustrations (photos and/or drawings) where possible.
 
-
+![](file:///C:/CAMILO/0.PhD/Literature/GEM_Multi_Risk_Silva_Draft/Scheme_Multi_hazard_GEM_v3.png)
 
 **Extended GEM Building_taxonomy for Multi-risk assessment**
 
