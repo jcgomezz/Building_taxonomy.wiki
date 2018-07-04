@@ -15,7 +15,7 @@ The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiavite 
 - GFZ- RIESGOS project working teams
 
 
-**Extended GEM Building_taxonomy for Multi-risk assessment**
+## Preliminary version for Multi-hazard- building -exposure taxonomy
 
 *1. Direction*[DIRECTION](https://github.com/jcgomezz/Building_taxonomy/wiki/Direction)
 
