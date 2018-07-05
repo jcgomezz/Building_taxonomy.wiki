@@ -35,7 +35,7 @@ The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiavite 
 
 *4. Height* [HEIGHT](https://github.com/jcgomezz/Building_taxonomy/wiki/Height)
 
-*5. Date of construction or retrofit*
+*5. Date of construction or retrofit* [DATE](https://github.com/jcgomezz/Building_taxonomy/wiki/Date)
 
 *6. Occupancy* [ OCCUPCY ](https://github.com/jcgomezz/Building_taxonomy/wiki/Occupancy-%5B-OCCUPCY-%5D)
 
@@ -55,9 +55,9 @@ The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiavite 
 
 *9. Ground floor hydrodynamics* [GFHIDRO](https://github.com/jcgomezz/Building_taxonomy/wiki/Ground-floor-hydrodynamics)
 
-*10. Non-Estructural Exterior Walls* 
+*10. Non-Estructural Exterior Walls/ Openings* 
 
-10.1 Openening Material [ NONSTRCEXW ](https://github.com/jcgomezz/Building_taxonomy/wiki/Exterior-Walls-%5B-NONSTRCEXW-%5D)
+10.1 Non-Estructural Exterior Walls Material [ NONSTRCEXW ](https://github.com/jcgomezz/Building_taxonomy/wiki/Exterior-Walls-%5B-NONSTRCEXW-%5D)
 
 10.2 Window protection [WINPROT](https://github.com/jcgomezz/Building_taxonomy/wiki/Window-protection)
 
