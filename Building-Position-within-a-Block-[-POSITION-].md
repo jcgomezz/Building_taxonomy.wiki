@@ -3,7 +3,6 @@ The position of a building in relation to other neighbouring buildings, in terms
 Adjoining is defined on the GEM Building taxonomy V2.0 (2013) as spaced apart a distance less than 4% of the height of the lower building.
 
 ![](https://taxonomy.openquake.org/images/buildingpositionwithinablock_diagram_-_1_400x208.jpg)
-buildingpositionwithinablock_diagram_-_1
 
 If x is less than 4% of h, the buildings are considered to be adjacent.
 
