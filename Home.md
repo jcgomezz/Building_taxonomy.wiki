@@ -29,11 +29,11 @@ The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiavite 
 
 3.1. System Ductility [ LLRS_DUCT ](https://github.com/jcgomezz/Building_taxonomy/wiki/System-Ductility-%5B-LLRS_DUCT-%5D)
 
-3.2. Seismic Code level
+3.2. Seismic Code level [CODE](https://github.com/jcgomezz/Building_taxonomy/wiki/Code-provisions)
 
-3.3. Columns- Wall density
+3.3. Columns- Wall density [DCW](https://github.com/jcgomezz/Building_taxonomy/wiki/Columns-Wall-density-%5BDCW%5D)
 
-*4. Height*
+*4. Height* [HEIGHT](https://github.com/jcgomezz/Building_taxonomy/wiki/Height)
 
 *5. Date of construction or retrofit*
 
