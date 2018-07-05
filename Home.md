@@ -1,6 +1,6 @@
 ## Welcome to the wiki of the preliminary version for Multi-hazard building exposure taxonomy
 
-This initiative was mainly based on: 
+This initiative, aimed to be a pilot for the RIESGOS project was mainly based on: 
 
 - GEM Building Taxonomy Version 2.0 
 Brzev S., C. Scawthorn, A.W. Charleson, L. Allen, M. Greene, K. Jaiswal, and V. Silva (2013), GEM Building Taxonomy Version 2.0, GEM Technical Report 2013-02 V1.0.0, 188 pp., GEM Foundation, Pavia, Italy, doi:10.13117/GEM.EXP-MOD.TR2013.02.
