@@ -67,3 +67,15 @@
 *13. Foundation* [FOUND](https://github.com/jcgomezz/Building_taxonomy/wiki/Foundation-System)
 
 *14. Fire protection* [ FIRE_PROT](https://github.com/jcgomezz/Building_taxonomy/wiki/Fire-protection)
+
+
+
+
+
+
+
+
+
+
+
+
