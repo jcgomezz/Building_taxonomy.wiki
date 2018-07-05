@@ -21,9 +21,9 @@ The index inverse compactness of a building is the relation of the area of open 
 
 **Adjancency**
 
-- 1. Single building (Neighbour 1° = 0 and Neighbour 2° = 0)
-- 2. Pair building or single building with annex (Neighbour 1° = 1 and Neighbour 2° = 0)
+- 1 . Single building (Neighbour 1° = 0 and Neighbour 2° = 0)
+- 2 . Pair building or single building with annex (Neighbour 1° = 1 and Neighbour 2° = 0)
 Corner building within a line of buildings (Neighbour 1° = 1 and Neighbour 2° ≥ 1)
-- 3. Building within a line of buildings (Neighbour 1° = 2 and Neighbour 2° ≥ 0
+- 3 . Building within a line of buildings (Neighbour 1° = 2 and Neighbour 2° ≥ 0
 - 4 . Building within a block (Neighbour 1° = 2 and Neighbour 2° ≥ 0) 
-- 5. Corner building within a block (Neighbour 1° = 3 and Neighbour 2° ≥ 0) 
+- 5 . Corner building within a block (Neighbour 1° = 3 and Neighbour 2° ≥ 0) 
