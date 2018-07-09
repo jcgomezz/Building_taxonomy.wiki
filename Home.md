@@ -35,6 +35,10 @@ The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiavite 
 
 *4. Height* [HEIGHT](https://github.com/jcgomezz/Building_taxonomy/wiki/Height)
 
+4.1. Number of storeys above ground [HNSAG](https://github.com/jcgomezz/Building_taxonomy/wiki/Number-of-storeys-above-ground-%5BHNSAG%5D)
+
+4.2 Height of the structure [HOTSE](https://github.com/jcgomezz/Building_taxonomy/wiki/Height-of-the-structure-%5BHOTSE%5D)
+
 *5. Date of construction or retrofit* [DATE](https://github.com/jcgomezz/Building_taxonomy/wiki/Date)
 
 *6. Occupancy* [ OCCUPCY ](https://github.com/jcgomezz/Building_taxonomy/wiki/Occupancy-%5B-OCCUPCY-%5D)
