@@ -1,7 +1,8 @@
-Number of storeys unknown [H99]()
+4.1.1. Number of storeys unknown [H99]: Number of storeys unknown
 
-Exact number of storeys above ground [H]()
+4.1.2. Exact number of storeys above ground [H]: Exact number of storeys above ground
 
-Range of number of storeys above ground [HBET]()
+4.1.3. Range of number of storeys above ground [HBET]: Range of number of storeys above ground
 
-Approximate number of storeys above ground [HAPP]()
+4.1.4. Approximate number of storeys above ground [HAPP]: Approximate number of storeys above
+ground
