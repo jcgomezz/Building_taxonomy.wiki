@@ -1,4 +1,4 @@
-The material is that from which the Lateral Load-Resisting System is primarily constructed. If there is more than one Lateral Load-Resisting System, chose the material of the more seismically vulnerable system. Do not include materials that are non-structural or that are not part of the primary Lateral Load-resisting System. For example, if Unreinforced Masonry walls resist the majority of the lateral load in a building where most of the gravity loads are carried by say wood or steel frames, the Material Type of the Lateral Load-resisting System should be listed as Masonry, Unreinforced.
+The material is that from which the Lateral Load-Resisting System is primarily constructed. If there is more than one Lateral Load-Resisting System, the material of the more seismically vulnerable system. should be chosen. Do not include materials that are non-structural or that are not part of the primary Lateral Load-resisting System. For example, if Unreinforced Masonry walls resist the majority of the lateral load in a building where most of the gravity loads are carried by say wood or steel frames, the Material Type of the Lateral Load-resisting System should be listed as Masonry, Unreinforced.
 [ source: online GEM Taxonomy glossary ]
 
 **Unknown Material** 
@@ -34,3 +34,18 @@ The material is that from which the Lateral Load-Resisting System is primarily c
 **Masonry, reinforced**
 [ MR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Masonry,-reinforced-%5B-MR-%5D)
 
+
+
+
+
+LEVEL 1
+
+- Material Technology [ MAT_TECH ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-Technology-%5B-MAT_TECH-%5D)
+
+LEVEL 1.1
+
+- **Material Properties** [ MAT_PROP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-Properties-%5B-MAT_PROP-%5D)
+
+LEVEL 2 (Only for Masonry, reinforced (MR))
+
+- Material-Technology-(additional) [ MAT_TECH_MR ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-technology-(additional))
