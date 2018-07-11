@@ -1,7 +1,7 @@
-Fire protection unknown	[FP99]()
+Fire protection unknown	[FP99]
 
-Fire protection not present [FIN]()
+Fire protection not present [FIN]
 
-Fire insulation present	[FII]()
+Fire insulation present	[FII]
 
-Sprinkler system present [FI]()
+Sprinkler system present [FI]
