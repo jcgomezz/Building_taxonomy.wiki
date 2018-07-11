@@ -9,7 +9,8 @@ Brzev S., C. Scawthorn, A.W. Charleson, L. Allen, M. Greene, K. Jaiswal, and V. 
 V. Silva, C. Yepes-Estrada, J. Dabbeek, L. Martins, R. Tiziana, Verruci E (2018). GED4ALL - Global
 Exposure Database for Multi-Hazard Risk Analysis - Inception Report. GEM Technical Report 2018-02,
 GEM Foundation, Pavia, Italy.
-The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiavite "Global Exposure Database for Multi-Hazard Risk Analysis" as part of the Challenge Funds supported by the Department for International Development of the United Kingdom.
+The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiative "Global Exposure Database for Multi-Hazard Risk Analysis" as part of the Challenge Funds supported by the Department for International Development of the United Kingdom.  
+*The attributes from this last reference has not been included here, due to the lack of permission since the final version of the document has not been officially published and it is still under revision. However, the information has been used to reinforce concepts, discussion and it will be published here as soon as possible.
 
 - Independent Research published on Journal Papers
 - GFZ- RIESGOS project working teams
