@@ -16,7 +16,9 @@ The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiative 
 - GFZ- RIESGOS project working teams
 
 
-## Preliminary version for Multi-hazard- building -exposure taxonomy
+## Preliminary version for Multi-hazard- building -exposure taxonomy:
+
+The next 12 classes are grouped in the GEM Building Taxonomy Version 2.0:
 
 *1. Direction*[DIRECTION](https://github.com/jcgomezz/Building_taxonomy/wiki/Direction)
 
@@ -45,8 +47,29 @@ The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiative 
 *12. Foundation* [FOUND](https://github.com/jcgomezz/Building_taxonomy/wiki/Foundation-System)
 
 
+## Other features from other sources:
+
+1. access to building
+
+-	single door
+-	double door
+-	revolving door
+-	automatic door
 
 
+2. access to backyard
+
+3.  front yard present
+
+4.  annex of outbuilding
+
+5.  under-cover parking
+
+6.  construction quality assessment
+
+7.  access to building
+
+8. construction of the outside wall / facade
 
 
 
