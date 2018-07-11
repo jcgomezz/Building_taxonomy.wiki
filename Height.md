@@ -12,6 +12,4 @@ The height of the building is defined measured in storeys. The number of storeys
 
 
 
-Height of the structure [H](https://github.com/jcgomezz/Building_taxonomy/wiki/Height-of-the-structure-%5BHOTSE%5D)
-
 
