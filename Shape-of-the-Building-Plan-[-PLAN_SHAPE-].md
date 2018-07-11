@@ -40,11 +40,11 @@ Where the building changes in plan cross-section (such as in the case of tower a
  
 
 **Triangular, with an opening in plan**
-[ PLFDO ]https://github.com/jcgomezz/Building_taxonomy/wiki/Triangular,-with-an-opening-in-plan-%5BPLFDO%5D()
+[ PLFDO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Triangular,-with-an-opening-in-plan-%5BPLFDO%5D)
  
 
 **Polygonal, solid (e.g. trapezoid, pentagon, hexagon)**
-[ PLFP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Polygonal,-solid-(e.g.-trapezoid,-pentagon,-hexagon)-%5BPLFP%5D)
+[ PLFP ](https://github.com/jcgomezz/Building_taxonomy/wiki/Polygonal,-solid,-e.g.-trapezoid,-pentagon,-hexagon-%5BPLFP%5D)
  
 
 **Polygonal, with an opening in plan**
