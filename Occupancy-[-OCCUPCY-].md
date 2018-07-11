@@ -1,5 +1,7 @@
 The type of activity (function) that the building is used for. This does not refer directly to the number of occupants.
 
+LEVEL 1:
+
 **Unknown occupancy**
 [ OC99 ](https://github.com/jcgomezz/Building_taxonomy/wiki/Unknown-occupancy-type-%5BOC99%5D)
  
@@ -39,3 +41,7 @@ The type of activity (function) that the building is used for. This does not ref
 **Other occupancy type**
 [ OCO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Other-occupancy-type-%5BOCO%5D)
  
+
+LEVEL 2:s
+
+- Building occupancy class - detail [ OCCUPCY_DT ](https://github.com/jcgomezz/Building_taxonomy/wiki/Building-occupancy-class---detail-%5BOCCUPCY_DT%5D)
