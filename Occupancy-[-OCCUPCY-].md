@@ -42,6 +42,6 @@ LEVEL 1:
 [ OCO ](https://github.com/jcgomezz/Building_taxonomy/wiki/Other-occupancy-type-%5BOCO%5D)
  
 
-LEVEL 2:s
+LEVEL 2:
 
 - Building occupancy class - detail [ OCCUPCY_DT ](https://github.com/jcgomezz/Building_taxonomy/wiki/Building-occupancy-class---detail-%5BOCCUPCY_DT%5D)
