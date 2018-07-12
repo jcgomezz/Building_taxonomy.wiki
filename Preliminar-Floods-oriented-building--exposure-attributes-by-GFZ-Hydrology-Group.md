@@ -2,26 +2,26 @@
 
 LEVEL 1: ACCESS
 
-*1.[BACC] Access to building:*
+*1. [BACC] Access to building:*
 - [BA99] access unknown 
 - [SD]	single door
 - [DD]	double door
 - [RD]	revolving door
 - [AD]	automatic door
 
-*2.access to building area below street level:*
+*2. [BACC_BSL] Access to building area below street level:*
 - [BSL99]  access below street level unknown
 - [BW]	basement window
 - [SW]	windows (souterrain)
 - [CD]	street-side cellar door
 - [SDE]	stair descent + entrance
 
-*3.[BACC_GF] accessibility of ground floor:*
+*3. [BACC_GF] accessibility of ground floor:*
 - [GF99] Ground floor access unknown 
 - [HP]	Hochparterre, ground floor accessible by steps
 - [SL] 	street level 
 
-*4.[BACC_BK] Access to backyard:*
+*4. [BACC_BK] Access to backyard:*
 - [BK99] Backyard access unknown 
 - [OD] open doorway
 - [OC]	open car entrance
@@ -30,7 +30,7 @@ LEVEL 1: ACCESS
 
 LEVEL 2: Windows
 
-*1. construction of residential building windows (Material):*
+*1. [WNDWS] Construction of residential building windows (Material):*
 - [WN99] - unknown windows type
 - [DW]	double window
 - [IG]	insolating glazing
@@ -38,7 +38,7 @@ LEVEL 2: Windows
 - [WL] wooden lattice windows
 - [SP]	simple window pane
 
-*2. height of ground floor windows:*	
+*2. Height of ground floor windows:*	
 -	normal residential windows
 -	display window slightly above street level
 -	display window up to street level
@@ -46,14 +46,14 @@ LEVEL 2: Windows
 ***
 #ANNEXES to main building
 
-*1.  annex of outbuilding:*
+*1. Annex of outbuilding:*
 -	garage
 -	shed
 -	swimming pool
 - other
 - gardens
 
-*2. under-cover parking:*
+*2. Under-cover parking:*
 -	garage on street level
 -	garage below street level
 -	underground car park entrance
@@ -69,12 +69,12 @@ LEVEL 2: Windows
 
 ***
 #LOCATION OF SOME DEVICES
-*1.HVAC (Heating ventilation and air conditioning)*:
+*1. HVAC (Heating ventilation and air conditioning)*:
 - Basement
 - groundfloor
 - Roof
 
-*2.Electrical regulation equiment*
+*2. Electrical regulation equiment*
 - BAsement
 - groundfloor
 - Roof
@@ -82,7 +82,7 @@ LEVEL 2: Windows
 ***
 #QUALITY
 
-*1.construction quality assessment:*
+*1. Construction quality assessment:*
 -	1, excellent, luxurious
 -	2
 -	3
