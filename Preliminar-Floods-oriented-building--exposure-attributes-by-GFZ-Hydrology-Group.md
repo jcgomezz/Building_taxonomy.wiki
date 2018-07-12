@@ -2,38 +2,43 @@
 
 LEVEL 1: ACCESS
 
-1.Access to building
--	single door
--	double door
--	revolving door
--	automatic door
+*1.[BACC] Access to building:*
+- [BA99] access unknown 
+- [SD]	single door
+- [DD]	double door
+- [RD]	revolving door
+- [AD]	automatic door
 
-2.access to building area below street level
--	basement window
--	windows (souterrain)
--	street-side cellar door
--	stair descent + entrance
+*2.access to building area below street level:*
+- [BSL99]  access below street level unknown
+- [BW]	basement window
+- [SW]	windows (souterrain)
+- [CD]	street-side cellar door
+- [SDE]	stair descent + entrance
 
-3.accessibility of ground floor
--	Hochparterre, ground floor accessible by steps
--	street level 
+*3.[BACC_GF] accessibility of ground floor:*
+- [GF99] Ground floor access unknown 
+- [HP]	Hochparterre, ground floor accessible by steps
+- [SL] 	street level 
 
-4.Access to backyard
--	open doorway
--	open car entrance
--	closed car entrance
+*4.[BACC_BK] Access to backyard:*
+- [BK99] Backyard access unknown 
+- [OD] open doorway
+- [OC]	open car entrance
+- [CC] closed car entrance
 
 
 LEVEL 2: Windows
 
-1. construction of residential building windows (Material)
--	double window
--	insolating glazing
--	light metal frame
--	wooden lattice windows
--	simple window pane
+*1. construction of residential building windows (Material):*
+- [WN99] - unknown windows type
+- [DW]	double window
+- [IG]	insolating glazing
+- [MF]	light metal frame
+- [WL] wooden lattice windows
+- [SP]	simple window pane
 
-2. height of ground floor windows	
+*2. height of ground floor windows:*	
 -	normal residential windows
 -	display window slightly above street level
 -	display window up to street level
@@ -41,21 +46,21 @@ LEVEL 2: Windows
 ***
 #ANNEXES to main building
 
-1.  annex of outbuilding
+*1.  annex of outbuilding:*
 -	garage
 -	shed
 -	swimming pool
 - other
 - gardens
 
-2. under-cover parking
+*2. under-cover parking:*
 -	garage on street level
 -	garage below street level
 -	underground car park entrance
 -	garage outbuilding
 -	carport
 
-3. Existence of flood- Mitigation works around
+*3. Existence of flood- Mitigation works around (direct impact)*
 - Trench
 - Dikes
 - Sandbagging
@@ -64,14 +69,20 @@ LEVEL 2: Windows
 
 ***
 #LOCATION OF SOME DEVICES
-- HVAC (Heating ventilation and air conditioning): Basement, groundfloor, Roof
+*1.HVAC (Heating ventilation and air conditioning)*:
+- Basement
+- groundfloor
+- Roof
 
-- Electrical regulation equiment: BAsement, groundfloor, Roof
+*2.Electrical regulation equiment*
+- BAsement
+- groundfloor
+- Roof
 
 ***
 #QUALITY
 
-1.construction quality assessment
+*1.construction quality assessment:*
 -	1, excellent, luxurious
 -	2
 -	3
@@ -79,9 +90,11 @@ LEVEL 2: Windows
 -	5
 -	6, very bad, in need of repairs
 
-#MATERIAL of exterior walls
+#MATERIAL of exterior walls:
 (Need to be explored more detaily in order to propose a clasification)
+***
 
+#GROUND SLOPE (It is already included in the GEM v.02 taxonomy)
 
 
 
