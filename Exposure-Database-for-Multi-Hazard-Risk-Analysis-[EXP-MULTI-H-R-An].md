@@ -6,5 +6,7 @@ Extending the scope of a taxonomy by considering a larger set of attributes woul
 - a more thorough description of buildings’ structural attributes would increase the chances of exploiting data mining and other statistical inference approaches to fill gaps in the data’s availability. Dependency relationships among attributes could be estimated empirically and would allow for a more reliable probabilistic description of exposure;
 - in situ collection of exposure data would be more efficient, since most of the burden associated with the implementation of surveys does not depend on the particular attributes recorded.
 
-## Other PRELIMINAR features from the GFZ Hydrology Group. (Floods oriented building -exposure attributes)[HYDRO_GFZ](https://github.com/jcgomezz/Building_taxonomy/wiki/Preliminar-Floods-oriented-building--exposure-attributes-by-GFZ-Hydrology-Group)
+## HAZUS 99 taxonomy of building nonstructural components and contents [NON-struct-HAZUS-99](https://github.com/jcgomezz/Building_taxonomy/wiki/HAZUS-99-taxonomy-of-building-nonstructural-components-and-contents-%5BNON-struct-HAZUS-99%5D)
+
+## Other PRELIMINAR features from the GFZ- Hydrology Group. (Floods oriented building -exposure attributes)[HYDRO_GFZ](https://github.com/jcgomezz/Building_taxonomy/wiki/Preliminar-Floods-oriented-building--exposure-attributes-by-GFZ-Hydrology-Group)
 
