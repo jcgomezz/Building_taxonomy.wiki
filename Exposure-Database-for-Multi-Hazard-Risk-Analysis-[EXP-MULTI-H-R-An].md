@@ -8,5 +8,7 @@ Extending the scope of a taxonomy by considering a larger set of attributes woul
 
 ## HAZUS 99 taxonomy of building nonstructural components and contents [NON-struct-HAZUS-99](https://github.com/jcgomezz/Building_taxonomy/wiki/HAZUS-99-taxonomy-of-building-nonstructural-components-and-contents-%5BNON-struct-HAZUS-99%5D)
 
+## HAZUS Multihazard (MH) by FEMA
+
 ## Other PRELIMINAR features (brainstorm) by: GFZ- Hydrology and Early Warning Groups. (Floods oriented building -exposure attributes)[HYDRO_GFZ](https://github.com/jcgomezz/Building_taxonomy/wiki/Preliminar-Floods-oriented-building--exposure-attributes-by-GFZ-Hydrology-Group)
 
