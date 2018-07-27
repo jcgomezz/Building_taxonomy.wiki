@@ -1,8 +1,11 @@
 ## Welcome to the wiki of the preliminary version for Multi-hazard building exposure taxonomy
 
-This initiative, aimed to be a pilot for the RIESGOS project was mainly based on: 
 
-'**_Multi-hazard risk_'**, refers to the risk arising from multiple hazards (Kappes et al., 2012a), whereas **'_Multi-risk_'**, is related to multiple risks such as economic, ecological, social, etc. In this initiave, the multi-hazard risk is considered, and mainly the **_physical vulnerability_** is analizezed, including the analysis of the **_physical fragility_** of the considered (in this case, structural) components (with a clear understanding of the **_failure models_** (Coburn et al., 1994).
+
+'**_Multi-hazard risk_'**, refers to the risk arising from multiple hazards (Kappes et al., 2012a), whereas **'_Multi-risk_'**, is related to multiple risks such as economic, ecological, social, etc. In this initiave, the multi-hazard risk is considered, and mainly the **_physical vulnerability_** is analizezed, including the analysis of the **_physical fragility_** of the considered (in this case, structural) components (with a clear understanding of the **_failure models_** (Coburn et al., 1994). More information can be read here: [Multi-hazard risk](https://github.com/jcgomezz/Building_taxonomy/wiki/Multi-hazard-risk)
+
+
+This initiative, aimed to be a pilot for the RIESGOS project was mainly based on: 
 
 - GEM Building Taxonomy Version 2.0 
 Brzev S., C. Scawthorn, A.W. Charleson, L. Allen, M. Greene, K. Jaiswal, and V. Silva (2013), GEM Building Taxonomy Version 2.0, GEM Technical Report 2013-02 V1.0.0, 188 pp., GEM Foundation, Pavia, Italy, doi:10.13117/GEM.EXP-MOD.TR2013.02.
