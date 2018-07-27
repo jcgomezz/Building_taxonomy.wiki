@@ -1,3 +1,5 @@
+The following is based on _Gallina et al., 2016:_
+
 Specifically, _**the multi-hazard concept**_ is related to the analysis of different relevant hazards, triggering and _**cascade effects**_ threatening the same exposed elements with or without temporal concurrence (Komendantova et al., 2014).
 
 According to Gaillina et al, 2016, it is possible to summarise two main approaches that consider both hazards and vulnerability: 
@@ -15,3 +17,14 @@ quantification of the interactions:
 - time stepping Monte Carlo simulations.
 
 Also, robust analyses and monitoring of environmental risks are the main tools provided by _**AMRA centre**_ (www.amracenter.com) (AMRA, 2012) for the development of quantitative multi-risk approaches in different EU funded _**projects (NaRAs, MATRIX, CLUVA and ByMur,**_ e.g., Komendantova et al., 2014)
+
+
+
+References:
+
+Gallina V, Torresan S, Critto A, et al (2016) A review of multi-risk methodologies for natural hazards:
+Consequences and challenges for a climate change impact assessment. Journal of Environmental
+Management 168:123–132. doi: 10.1016/j.jenvman.2015.11.011.
+
+Komendantova, N., Mrzyglocki, R., Mignan, A., Khazai, B., Wenzel, F., Patt, A., **Fleming**, K., 2014. Multi-hazard and multi-risk decision support tools as a part of participatory risk governance: feedback from civil protection stakeholders.
+Int. J. Disaster Risk Reduct. 8, 50e67. http://dx.doi.org/10.1016/j.ijdrr.2013.12.006i.
