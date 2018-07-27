@@ -32,6 +32,6 @@
 
 
 
-** Expanding the former towards an Exposure Database for Multi-Hazard Risk Analysis** [EXP-MULTI-H-R-An](https://github.com/jcgomezz/Building_taxonomy/wiki/Exposure-Database-for-Multi-Hazard-Risk-Analysis-%5BEXP-MULTI-H-R-An%5D)
+**Expanding the former towards an Exposure Database for Multi-Hazard Risk Analysis** [EXP-MULTI-H-R-An](https://github.com/jcgomezz/Building_taxonomy/wiki/Exposure-Database-for-Multi-Hazard-Risk-Analysis-%5BEXP-MULTI-H-R-An%5D)
 
 
