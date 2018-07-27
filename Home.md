@@ -2,7 +2,7 @@
 
 
 
-'**_Multi-hazard risk_'**, refers to the risk arising from multiple hazards (Kappes et al., 2012a), whereas **'_Multi-risk_'**, is related to multiple risks such as economic, ecological, social, etc. In this initiave, the multi-hazard risk is considered, and mainly the **_physical vulnerability_** is analized, including the analysis of the **_physical fragility_** of the considered (in this case, structural) components (with a clear understanding of the **_failure models_** (Coburn et al., 1994). More information can be read here: [Multi-hazard risk](https://github.com/jcgomezz/Building_taxonomy/wiki/Multi-hazard-risk)
+'**_Multi-hazard risk_'**, refers to the risk arising from multiple hazards (Kappes et al., 2012a), whereas **'_Multi-risk_'**, is related to multiple risks such as economic, ecological, social, etc. In this initiave, the multi-hazard risk is considered, and mainly the **_physical vulnerability_** is analized, including the analysis of the **_physical fragility_** of the considered (in this case, structural) components (with a clear understanding of the **_failure models_** (Coburn et al., 1994). More information can be read here: [Multi-hazard risk and Multi-risk assessments](https://github.com/jcgomezz/Building_taxonomy/wiki/Multi-hazard-risk)
 
 
 This initiative, focused on the physical fragility analysis, by considering a _**Multi-hazard- building -exposure taxonomy**_, is aimed to be a pilot for the RIESGOS project, and was mainly based on: 
