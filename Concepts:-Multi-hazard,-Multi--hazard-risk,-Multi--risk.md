@@ -27,4 +27,4 @@ Consequences and challenges for a climate change impact assessment. Journal of E
 Management 168:123–132. doi: 10.1016/j.jenvman.2015.11.011.
 
 Komendantova, N., Mrzyglocki, R., Mignan, A., Khazai, B., Wenzel, F., Patt, A., **Fleming**, K., 2014. Multi-hazard and multi-risk decision support tools as a part of participatory risk governance: feedback from civil protection stakeholders.
-Int. J. Disaster Risk Reduct. 8, 50e67. http://dx.doi.org/10.1016/j.ijdrr.2013.12.006i.
+Int. J. Disaster Risk Reduct. 8, 50e67.
