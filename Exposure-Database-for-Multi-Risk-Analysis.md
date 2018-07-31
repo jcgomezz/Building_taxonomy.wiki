@@ -19,3 +19,5 @@ Extending the scope of a taxonomy by considering a _**larger set of attributes**
 
 ## Other PRELIMINAR features (brainstorm) by: GFZ- Hydrology and Early Warning Groups. (Floods oriented building -exposure attributes)[HYDRO_GFZ](https://github.com/jcgomezz/Building_taxonomy/wiki/Preliminar-Floods-oriented-building--exposure-attributes-by-GFZ-Hydrology-Group)
 
+##Other features which may be integrated into a Multi risk exposure taxonomy [OTHER](https://github.com/jcgomezz/Building_taxonomy/wiki/Other-feature-which-may-be-integrated-into-a-Multi-risk-exposure-taxonomy
+
