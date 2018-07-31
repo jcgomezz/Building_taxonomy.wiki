@@ -1,4 +1,4 @@
-# The elongatedness, the orientation to and other geometrical properties
+## The elongatedness, the orientation to and other geometrical properties
 
 See: Blanco- Vogt (2014,2016), Mazzorana et al (2014)
 
