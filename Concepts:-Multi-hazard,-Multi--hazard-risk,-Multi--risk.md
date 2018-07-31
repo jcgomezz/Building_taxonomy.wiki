@@ -1,4 +1,4 @@
-The following is based on _Gallina et al., 2016:_
+The following content is mainly based on _Gallina et al., 2016:_
 
 Specifically, _**the multi-hazard concept**_ is related to the analysis of different relevant hazards, triggering and _**cascade effects**_ threatening the same exposed elements with or without temporal concurrence (Komendantova et al., 2014).
 
