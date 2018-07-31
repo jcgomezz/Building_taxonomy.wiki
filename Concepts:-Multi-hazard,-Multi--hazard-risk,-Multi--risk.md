@@ -33,6 +33,30 @@ Also, robust analyses and monitoring of environmental risks are the main tools p
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 _**For more detailed explanations about the former basic- definitions, please see:**_
 
 _Gallina V, Torresan S, Critto A, et al (2016) A review of multi-risk methodologies for natural hazards:_
