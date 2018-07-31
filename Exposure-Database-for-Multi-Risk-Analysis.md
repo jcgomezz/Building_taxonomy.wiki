@@ -10,7 +10,12 @@ Extending the scope of a taxonomy by considering a _**larger set of attributes**
 
 ## HAZUS 99 taxonomy of building nonstructural components and contents [NON-struct-HAZUS-99](https://github.com/jcgomezz/Building_taxonomy/wiki/HAZUS-99-taxonomy-of-building-nonstructural-components-and-contents-%5BNON-struct-HAZUS-99%5D)
 
-## HAZUS Multihazard (MH) by FEMA
+## HAZUS Multihazard (MH) by FEMA (The Federal Emergency Management Agency of United States)
+
+
+## RiskScape [RiskScape](https://github.com/jcgomezz/Building_taxonomy/wiki/RiskScape) (For New Zeland)(GNS & NIWA, 2010. RiskScapeduser Manual. Version 0.2.30. 
+
+## CAPRA [CAPRA](https://github.com/jcgomezz/Building_taxonomy/wiki/CAPRA) (Bernal, G., 2010. CAPRA: multi-hazard approach. In: Conference Presentation in the Understanding Risk Forum)
 
 ## Other PRELIMINAR features (brainstorm) by: GFZ- Hydrology and Early Warning Groups. (Floods oriented building -exposure attributes)[HYDRO_GFZ](https://github.com/jcgomezz/Building_taxonomy/wiki/Preliminar-Floods-oriented-building--exposure-attributes-by-GFZ-Hydrology-Group)
 
