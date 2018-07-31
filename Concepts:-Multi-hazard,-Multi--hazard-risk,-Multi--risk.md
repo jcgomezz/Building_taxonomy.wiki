@@ -6,12 +6,25 @@ According to Gaillina et al, 2016, it is possible to summarise two main approach
 - the multi-hazard risk assessment (Kappes et al., 2012a) 
 - the multi-risk assessment (Carpignano et al., 2009; Garcia-Aristizabal and Marzocchi, 2012a, 2012b; Kappes et al., 2012a).
 
-_**The multi-hazard risk assessment**_ provide an analysis of different hazards -aggregating them in a multi-hazard index - and the assessment of a total territorial vulnerability (i.e. no hazard-dependent vulnerability) allowing a multi-hazard risk assessment. _**The multi-hazard risk methodologies**_ perform a qualitative aggregation of hazards and vulnerability by means of questionnaires (Greiving, 2006; Greiving et al., 2006; Olfert et al., 2006; Schmidt-Thome, 2006  ) or semi-quantitative assessment assigning scores and weights to the identified classes (Wipulanusat et al., 2009). However, the results allow a classification of the multihazard risk in qualitative terms (e.g. low, medium, high).
+_**The multi-hazard risk assessment**_ provide an analysis of different hazards -aggregating them in a multi-hazard index - and the assessment of a total territorial vulnerability (i.e. no hazard-dependent vulnerability) allowing a multi-hazard risk assessment. _**The multi-hazard risk methodologies**_ perform a qualitative aggregation of hazards and vulnerability by means of questionnaires (Greiving, 2006; Greiving et al., 2006; Olfert et al., 2006; Schmidt-Thome, 2006  ) or semi-quantitative assessment assigning scores and weights to the identified classes (Wipulanusat et al., 2009). However, the results allow a classification of the multihazard risk in qualitative terms (e.g. low, medium, high). This approach follows the next steps:
+
+1. Hazard assessment;
+2. Multi-hazard assessment;
+3. Exposure assessment of elements at risk;
+4. Vulnerability assessment;
+5. Multi-hazard risk assessment.
 
 _**The multi-risk assessment**_, is more complex and it comprises both multi-hazard and multi-vulnerability concepts taking into account possible hazards and vulnerability interactions (Carpignano et al., 2009; Garcia-Aristizabal and Marzocchi, 2012a, 2012b).  _**The multi-risk methodologies**_, the approaches are more focused on the quantitative assessment of the multi-risk, allowing a more detailed analysis of hazard and vulnerability correlations. 
+This approach follows the next steps:
 
-Among the _**EU FP7 project,**_ the "New Multi-Hazard and Multi-Risk Assessment Methods for Europe (_**MATRIX**_ project)" (Farrokh and Zhongqiang, 2013), three different methods are suggested for the description and
-quantification of the interactions: 
+1. Hazard assessment;
+2. Exposure assessment of elements at risk;
+3. Vulnerability assessment;
+4. Single-risk assessment;
+5. Multi-risk assessment.
+
+
+Among the _**EU FP7 project,**_ the "New Multi-Hazard and Multi-Risk Assessment Methods for Europe (_**MATRIX**_ project)" (Farrokh and Zhongqiang, 2013), three different methods are suggested for the description and quantification of the interactions: 
 - Event tree, 
 - Bayesian networks
 - time stepping Monte Carlo simulations.
