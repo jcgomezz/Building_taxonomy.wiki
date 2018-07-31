@@ -8,7 +8,9 @@
 
 In the RIESGOS initiative, _**the second definition of the multi-risk is considered**_, and mainly the **_physical vulnerability_** will be analized, including the analysis of the **_physical fragility_** of the considered structural- exposed- components, with a further study of their **_failure models_** (Coburn et al., 1994). More information about these regards can be read here: [Multi-hazard risk and Multi-risk assessments](https://github.com/jcgomezz/Building_taxonomy/wiki/Concepts:-Multi-hazard,-Multi--hazard-risk,-Multi--risk)
 
-Being focused on the physical fragility analysis, by considering a _**Multi-hazard- building -exposure taxonomy**_, this initiative is aimed to be build a pilot exposure taxonomy for multi-risk assessment on the framework of the RIESGOS project. The contented herein is mainly based on: 
+Being focused on the physical fragility analysis, by considering a _**Multi-hazard- building -exposure taxonomy**_, this initiative is aimed to be build a pilot exposure taxonomy for multi-risk assessment on the framework of the RIESGOS project. Widely used structural taxonomies include: ATC-13 FEMA 154, HAZUS, European Macroseismic Scale 1998 (EMS-98), PAGER-STR, and the World Housing Encyclopedia (WHE) .
+
+The contented herein is mainly based on: 
 
 - GEM Building Taxonomy Version 2.0 
 Brzev S., C. Scawthorn, A.W. Charleson, L. Allen, M. Greene, K. Jaiswal, and V. Silva (2013), GEM Building Taxonomy Version 2.0, GEM Technical Report 2013-02 V1.0.0, 188 pp., GEM Foundation, Pavia, Italy, doi:10.13117/GEM.EXP-MOD.TR2013.02.
