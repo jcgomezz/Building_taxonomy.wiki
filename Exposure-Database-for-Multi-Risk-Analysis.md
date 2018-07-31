@@ -10,7 +10,7 @@ Extending the scope of a taxonomy by considering a _**larger set of attributes**
 
 ## HAZUS 99 taxonomy of building nonstructural components and contents [NON-struct-HAZUS-99](https://github.com/jcgomezz/Building_taxonomy/wiki/HAZUS-99-taxonomy-of-building-nonstructural-components-and-contents-%5BNON-struct-HAZUS-99%5D)
 
-## HAZUS Multihazard (MH) by FEMA (The Federal Emergency Management Agency of United States)
+## HAZUS Multihazard (MH) [HAZUS-MH](https://github.com/jcgomezz/Building_taxonomy/wiki/HAZUS-MH) by FEMA (The Federal Emergency Management Agency of United States)
 
 
 ## RiskScape [RiskScape](https://github.com/jcgomezz/Building_taxonomy/wiki/RiskScape) (For New Zeland)(GNS & NIWA, 2010. RiskScapeduser Manual. Version 0.2.30. 
