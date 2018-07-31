@@ -26,7 +26,7 @@ The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiative 
 
 ## Preliminary version for Multi-hazard- building -exposure taxonomy:
 
-The next 12 classes are grouped in the GEM Building Taxonomy Version 2.0:
+The next 12 classes are grouped in the GEM Building Taxonomy Version 2.0 (_**SEISMIC- risk**_ assessment- oriented)
 
 *1. Direction*[DIRECTION](https://github.com/jcgomezz/Building_taxonomy/wiki/Direction)
 
@@ -56,6 +56,6 @@ The next 12 classes are grouped in the GEM Building Taxonomy Version 2.0:
 
 
 
-## Expanding the former towards an Exposure Database for Multi-Hazard Risk Analysis [EXP-MULTI-H-R-An](https://github.com/jcgomezz/Building_taxonomy/wiki/Exposure-Database-for-Multi-Hazard-Risk-Analysis-%5BEXP-MULTI-H-R-An%5D)
+## Expanding the former towards an Exposure Database for Multi Risk Analysis [EXP-MULTI-H-R-An](https://github.com/jcgomezz/Building_taxonomy/wiki/Exposure-Database-for-Multi-Hazard-Risk-Analysis-%5BEXP-MULTI-H-R-An%5D)
 
 
