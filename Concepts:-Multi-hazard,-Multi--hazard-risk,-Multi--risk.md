@@ -35,9 +35,9 @@ Also, robust analyses and monitoring of environmental risks are the main tools p
 
 _**For more detailed explanations about the former basic- definitions, please see:**_
 
-Gallina V, Torresan S, Critto A, et al (2016) A review of multi-risk methodologies for natural hazards:
-Consequences and challenges for a climate change impact assessment. Journal of Environmental
-Management 168:123–132. doi: 10.1016/j.jenvman.2015.11.011.
+_Gallina V, Torresan S, Critto A, et al (2016) A review of multi-risk methodologies for natural hazards:_
+_Consequences and challenges for a climate change impact assessment. Journal of Environmental_
+_Management 168:123–132. doi: 10.1016/j.jenvman.2015.11.011._
 
-Komendantova, N., Mrzyglocki, R., Mignan, A., Khazai, B., Wenzel, F., Patt, A., **Fleming**, K., 2014. Multi-hazard and multi-risk decision support tools as a part of participatory risk governance: feedback from civil protection stakeholders.
-Int. J. Disaster Risk Reduct. 8, 50e67.
+_Komendantova, N., Mrzyglocki, R., Mignan, A., Khazai, B., Wenzel, F., Patt, A., **Fleming**, K., 2014. Multi-hazard and multi-risk decision support tools as a part of participatory risk governance: feedback from civil protection stakeholders._
+_Int. J. Disaster Risk Reduct. 8, 50e67._
