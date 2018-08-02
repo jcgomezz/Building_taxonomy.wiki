@@ -1,4 +1,4 @@
-#OPENINGS
+# OPENINGS
 
 LEVEL 1: Access
 
@@ -44,7 +44,7 @@ LEVEL 2: Windows
 -	display window up to street level
 
 ***
-#ANNEXES to main building
+# ANNEXES to main building
 
 *1. Annex of outbuilding:*
 -	garage
@@ -68,7 +68,7 @@ LEVEL 2: Windows
 - Homes on top of stilts
 
 ***
-#LOCATION OF SOME DEVICES
+# LOCATION OF SOME DEVICES
 *1. HVAC (Heating ventilation and air conditioning)*:
 - Basement
 - groundfloor
@@ -90,7 +90,7 @@ LEVEL 2: Windows
 -	5
 -	6, very bad, in need of repairs
 
-#ROOF (It is already included in the GEM v.02 taxonomy). See: Blanco- Vogt (2014,2016)
+# ROOF (It is already included in the GEM v.02 taxonomy). See: Blanco- Vogt (2014,2016)
 
 
 
