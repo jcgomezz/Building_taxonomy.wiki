@@ -16,5 +16,5 @@ Extending the scope of a taxonomy by considering a _**larger set of attributes**
 
 ### Other features which may be integrated into a Multi risk exposure taxonomy [OTHER_under_construction]()
 
-### Existing multi-risk tools [Existing multi-risk tools](https://github.com/jcgomezz/Building_taxonomy/wiki/Existing_Multi_Risk_Assessment_tools)
+### Existing multi-risk assessment tools [Existing multi-risk tools](https://github.com/jcgomezz/Building_taxonomy/wiki/Existing_Multi_Risk_Assessment_tools)
 
