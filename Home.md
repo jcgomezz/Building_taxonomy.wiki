@@ -28,6 +28,8 @@ The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiative 
 
 ## Preliminary version for Multi-hazard- building -exposure taxonomy:
 
+Please find a genera description about the particularities of the GEM faceted taxonomy here: GEM_Taxonomy[GEM_Tax](https://github.com/jcgomezz/Building_taxonomy/wiki/Gem_Faceted_Taxonomy)
+
 The next 12 classes are grouped in the GEM Building Taxonomy Version 2.0 (_**SEISMIC- risk**_ assessment- oriented)
 
 *1. Direction*[DIRECTION](https://github.com/jcgomezz/Building_taxonomy/wiki/Direction)
