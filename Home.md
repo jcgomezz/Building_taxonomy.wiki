@@ -26,7 +26,7 @@ The latter contains a Multi-hazard Exposure Taxonomy compiled in the initiative 
 - GFZ- RIESGOS project working teams
 
 
-## Preliminary version for Multi-hazard- building -exposure taxonomy:
+## GEM Building Taxonomy Version 2.0:
 
 Please find a general description about the particularities of the GEM faceted taxonomy here: GEM_Taxonomy [GEM_Tax](https://github.com/jcgomezz/Building_taxonomy/wiki/Gem_Faceted_Taxonomy)
 
