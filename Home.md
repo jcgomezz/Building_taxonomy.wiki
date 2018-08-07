@@ -6,7 +6,7 @@
 - Multiple risks such as economic, ecological, social, etc. 
 - It determines the whole risk from several hazards, taking into account possible hazards and vulnerability interactions entailing both a multi-hazard and multi-vulnerability perspective.
 
-In the RIESGOS initiative, _**the second definition of the multi-risk is considered**_, and mainly the **_physical vulnerability_** will be analized, including the analysis of the **_physical fragility_** of the considered structural- exposed- components, with a further study of their **_failure models_** (Coburn et al., 1994). More information about these regards can be read here: [Multi-hazard risk and Multi-risk assessments](https://github.com/jcgomezz/Building_taxonomy/wiki/Concepts:-Multi-hazard,-Multi--hazard-risk,-Multi--risk)
+In the RIESGOS initiative, _**the second definition of the multi-risk is considered**_, and mainly the **_physical vulnerability_** will be analyzed, including the analysis of the **_physical fragility_** of the considered structural- exposed- components, with a further study of their **_failure models_** (Coburn et al., 1994). More information about these regards can be read here: [Multi-hazard risk and Multi-risk assessments](https://github.com/jcgomezz/Building_taxonomy/wiki/Concepts:-Multi-hazard,-Multi--hazard-risk,-Multi--risk)
 
 Being focused on the physical fragility analysis, by considering a _**Multi-hazard- building -exposure taxonomy**_, this initiative is aimed to be build a pilot exposure taxonomy for multi-risk assessment on the framework of the RIESGOS project. Widely used structural taxonomies include: ATC-13 FEMA 154, HAZUS, European Macroseismic Scale 1998 (EMS-98), PAGER-STR, and the World Housing Encyclopedia (WHE) .
 
