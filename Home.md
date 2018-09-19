@@ -36,7 +36,7 @@ The next 12 classes are grouped in the GEM Building Taxonomy Version 2.0 (_**SEI
 
 *2. Material of Lateral Load Resisting System* [ MAT_TYPE ](https://github.com/jcgomezz/Building_taxonomy/wiki/Material-of-Lateral-Load-Resisting-System-%5B-MAT_TYPE-%5D)
 
-*3. Lateral-Load Resisting System* [LLRS](https://github.com/jcgomezz/Building_taxonomy/wiki/Type-of-Lateral-Load-Resisting-System-%5B-LLRS-%5D)
+*3. Lateral-Load Resisting System* [LLRS](https://github.com/jcgomezz/Building_taxonomy/wiki/Type-of-Lateral-Load-Resisting-System-%5BLLRS_type%5D)
 
 *4. Height* [HEIGHT](https://github.com/jcgomezz/Building_taxonomy/wiki/Height)
 
